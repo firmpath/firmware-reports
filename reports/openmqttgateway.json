@@ -560,18 +560,6 @@
           ]
         },
         {
-          "id": "CVE-2026-93776",
-          "title": "Client-authentication bypass through cross-SNI session resumption",
-          "severity": "high",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-sni-session-resumption-authentication-bypass/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-93776"
-          ]
-        },
-        {
           "id": "CVE-2026-115489",
           "title": "Non-null-terminated output from mbedtls_x509_dn_gets()",
           "severity": "high",
@@ -701,6 +689,18 @@
           "links": [
             "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2023-10-2/",
             "https://www.cve.org/CVERecord?id=CVE-2023-45199"
+          ]
+        },
+        {
+          "id": "CVE-2026-93776",
+          "title": "Client-authentication bypass through cross-SNI session resumption",
+          "severity": "high",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-sni-session-resumption-authentication-bypass/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-93776"
           ]
         },
         {
@@ -1555,6 +1555,30 @@
           "links": [
             "https://github.com/openthread/openthread/security/advisories/GHSA-pgq2-v29j-vr6j",
             "https://www.cve.org/CVERecord?id=CVE-2026-8369"
+          ]
+        },
+        {
+          "id": "CVE-2026-146831",
+          "title": "Reachable assertion (DoS) on a TCP listener via a SYN|RST segment in TCPlp",
+          "severity": "medium",
+          "vendor": "openthread",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://github.com/openthread/openthread/security/advisories/GHSA-cj89-m988-9wr8",
+            "https://www.cve.org/CVERecord?id=CVE-2026-146831"
+          ]
+        },
+        {
+          "id": "CVE-2026-125286",
+          "title": "Use of OpenThread key mode 0 outside of commissioning window leads to assert",
+          "severity": "medium",
+          "vendor": "silabs",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://raw.githubusercontent.com/SiliconLabsSoftware/docs-security-advisories/main/Advisories/80000000-80000099/A-80000088.md",
+            "https://www.cve.org/CVERecord?id=CVE-2026-125286"
           ]
         }
       ]

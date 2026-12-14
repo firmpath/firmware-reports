@@ -17,14 +17,14 @@ Firmpath.
 | [WLED](https://app.firmpath.dev/reports/wled) | 27 | **67** | 40 | [data](reports/wled.json) |
 | [ESPHome](https://app.firmpath.dev/reports/esphome) | 17 | **56** | 39 | [data](reports/esphome.json) |
 | [ESPEasy](https://app.firmpath.dev/reports/espeasy) | 17 | **53** | 36 | [data](reports/espeasy.json) |
-| [OpenEVSE](https://app.firmpath.dev/reports/openevse) | 35 | **71** | 36 | [data](reports/openevse.json) |
-| [MicroPython](https://app.firmpath.dev/reports/micropython) | 5 | **43** | 35 | [data](reports/micropython.json) |
+| [OpenEVSE](https://app.firmpath.dev/reports/openevse) | 37 | **73** | 36 | [data](reports/openevse.json) |
+| [MicroPython](https://app.firmpath.dev/reports/micropython) | 5 | **44** | 35 | [data](reports/micropython.json) |
 | [Tasmota](https://app.firmpath.dev/reports/tasmota) | 17 | **52** | 35 | [data](reports/tasmota.json) |
-| [OpenDTU](https://app.firmpath.dev/reports/opendtu) | 56 | **85** | 29 | [data](reports/opendtu.json) |
-| [OpenShock](https://app.firmpath.dev/reports/openshock) | 56 | **85** | 29 | [data](reports/openshock.json) |
+| [OpenDTU](https://app.firmpath.dev/reports/opendtu) | 58 | **87** | 29 | [data](reports/opendtu.json) |
+| [OpenShock](https://app.firmpath.dev/reports/openshock) | 58 | **87** | 29 | [data](reports/openshock.json) |
 | [PX4 Autopilot](https://app.firmpath.dev/reports/px4) | 2 | **12** | 8 | [data](reports/px4.json) |
+| [OpenThread Border Router](https://app.firmpath.dev/reports/ot-br-posix) | 19 | **33** | 7 | [data](reports/ot-br-posix.json) |
 | [OpenMQTTGateway](https://app.firmpath.dev/reports/openmqttgateway) | 27 | **30** | 3 | [data](reports/openmqttgateway.json) |
-| [OpenThread Border Router](https://app.firmpath.dev/reports/ot-br-posix) | 18 | **27** | 3 | [data](reports/ot-br-posix.json) |
 | [PebbleOS](https://app.firmpath.dev/reports/pebbleos) | 0 | **3** | 3 | [data](reports/pebbleos.json) |
 | [Crazyflie](https://app.firmpath.dev/reports/crazyflie) | 10 | **11** | 1 | [data](reports/crazyflie.json) |
 | [Raspberry Pi Debug Probe](https://app.firmpath.dev/reports/debugprobe) | 6 | **7** | 1 | [data](reports/debugprobe.json) |

@@ -251,18 +251,6 @@
           ]
         },
         {
-          "id": "CVE-2026-116375",
-          "title": "TLS 1.3 HRR can bypass SNI-based client authentication",
-          "severity": "high",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-tls-1-3-hrr-can-bypass-sni/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-116375"
-          ]
-        },
-        {
           "id": "CVE-2026-115490",
           "title": "TLS client completes a TLS 1.3 handshake without secret keying material",
           "severity": "high",
@@ -284,18 +272,6 @@
           "links": [
             "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-resize-heartbleed/",
             "https://www.cve.org/CVERecord?id=CVE-2026-115488"
-          ]
-        },
-        {
-          "id": "CVE-2026-93776",
-          "title": "Client-authentication bypass through cross-SNI session resumption",
-          "severity": "high",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-sni-session-resumption-authentication-bypass/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-93776"
           ]
         },
         {
@@ -392,6 +368,30 @@
           "links": [
             "https://nvd.nist.gov/vuln/detail/CVE-2025-47917",
             "https://www.cve.org/CVERecord?id=CVE-2025-47917"
+          ]
+        },
+        {
+          "id": "CVE-2026-116375",
+          "title": "TLS 1.3 HRR can bypass SNI-based client authentication",
+          "severity": "high",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-tls-1-3-hrr-can-bypass-sni/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-116375"
+          ]
+        },
+        {
+          "id": "CVE-2026-93776",
+          "title": "Client-authentication bypass through cross-SNI session resumption",
+          "severity": "high",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-sni-session-resumption-authentication-bypass/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-93776"
           ]
         },
         {
@@ -1439,6 +1439,18 @@
           "links": [
             "https://github.com/openthread/openthread/security/advisories/GHSA-pgq2-v29j-vr6j",
             "https://www.cve.org/CVERecord?id=CVE-2026-8369"
+          ]
+        },
+        {
+          "id": "CVE-2026-146831",
+          "title": "Reachable assertion (DoS) on a TCP listener via a SYN|RST segment in TCPlp",
+          "severity": "medium",
+          "vendor": "openthread",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://github.com/openthread/openthread/security/advisories/GHSA-cj89-m988-9wr8",
+            "https://www.cve.org/CVERecord?id=CVE-2026-146831"
           ]
         }
       ]

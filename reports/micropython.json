@@ -10,10 +10,10 @@
     "look": 4,
     "clear": 2,
     "unwatched": 30,
-    "vulnerabilities": 43,
+    "vulnerabilities": 44,
     "nvd_would_report": 5,
     "missed_by_nvd_scanners": 35,
-    "not_checked_against_nvd": 3
+    "not_checked_against_nvd": 4
   },
   "components": 39,
   "fix": [
@@ -47,18 +47,6 @@
           ]
         },
         {
-          "id": "CVE-2026-116375",
-          "title": "TLS 1.3 HRR can bypass SNI-based client authentication",
-          "severity": "high",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-tls-1-3-hrr-can-bypass-sni/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-116375"
-          ]
-        },
-        {
           "id": "CVE-2026-115490",
           "title": "TLS client completes a TLS 1.3 handshake without secret keying material",
           "severity": "high",
@@ -80,18 +68,6 @@
           "links": [
             "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-resize-heartbleed/",
             "https://www.cve.org/CVERecord?id=CVE-2026-115488"
-          ]
-        },
-        {
-          "id": "CVE-2026-93776",
-          "title": "Client-authentication bypass through cross-SNI session resumption",
-          "severity": "high",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-sni-session-resumption-authentication-bypass/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-93776"
           ]
         },
         {
@@ -164,6 +140,30 @@
           "links": [
             "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-07-heap-corruption-early-renegotiation-corrupted-dtls-record/",
             "https://www.cve.org/CVERecord?id=CVE-2026-50713"
+          ]
+        },
+        {
+          "id": "CVE-2026-116375",
+          "title": "TLS 1.3 HRR can bypass SNI-based client authentication",
+          "severity": "high",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-tls-1-3-hrr-can-bypass-sni/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-116375"
+          ]
+        },
+        {
+          "id": "CVE-2026-93776",
+          "title": "Client-authentication bypass through cross-SNI session resumption",
+          "severity": "high",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-sni-session-resumption-authentication-bypass/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-93776"
           ]
         },
         {
@@ -457,58 +457,6 @@
       ]
     },
     {
-      "name": "lwip",
-      "version": "2.2.1",
-      "action": "No fixed version given. Read the advisory.",
-      "vulns": [
-        {
-          "id": "CVE-2020-22283",
-          "title": "Buffer overflow vulnerability via a crafted ICMPv6 message may lead to accessing sensitive information",
-          "severity": "high",
-          "vendor": "silabs",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2020-22283",
-            "https://www.cve.org/CVERecord?id=CVE-2020-22283"
-          ]
-        },
-        {
-          "id": "CVE-2026-112062",
-          "title": "lwIP through 2.2.1 Stack Out-of-Bounds Write via mDNS Search Response Handler",
-          "severity": null,
-          "vendor": "OSV",
-          "exploited": false,
-          "nvd_scanner": null,
-          "links": [
-            "https://osv.dev/vulnerability/CVE-2026-112062"
-          ]
-        },
-        {
-          "id": "CVE-2026-119053",
-          "title": "lwIP 2.0.0 through 2.2.1 SNMP Agent Out-of-Bounds Read via snmp_pbuf_stream_writeto()",
-          "severity": null,
-          "vendor": "OSV",
-          "exploited": false,
-          "nvd_scanner": null,
-          "links": [
-            "https://osv.dev/vulnerability/CVE-2026-119053"
-          ]
-        },
-        {
-          "id": "CVE-2026-8836",
-          "title": "lwIP snmpv3 USM snmp_msg.c snmp_parse_inbound_frame stack-based overflow",
-          "severity": null,
-          "vendor": "OSV",
-          "exploited": false,
-          "nvd_scanner": null,
-          "links": [
-            "https://osv.dev/vulnerability/CVE-2026-8836"
-          ]
-        }
-      ]
-    },
-    {
       "name": "btstack",
       "version": "1.5.6.2",
       "action": "Upgrade to 1.8.1 or later",
@@ -547,6 +495,69 @@
           "links": [
             "https://nvd.nist.gov/vuln/detail/CVE-2026-28526",
             "https://www.cve.org/CVERecord?id=CVE-2026-28526"
+          ]
+        },
+        {
+          "id": "CVE-2026-146757",
+          "title": "BlueKitchen BTstack through 1.8.3 Heap Overflow via AVRCP GET_ELEMENT_ATTRIBUTES Parser",
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-146757"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lwip",
+      "version": "2.2.1",
+      "action": "No fixed version given. Read the advisory.",
+      "vulns": [
+        {
+          "id": "CVE-2020-22283",
+          "title": "Buffer overflow vulnerability via a crafted ICMPv6 message may lead to accessing sensitive information",
+          "severity": "high",
+          "vendor": "silabs",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2020-22283",
+            "https://www.cve.org/CVERecord?id=CVE-2020-22283"
+          ]
+        },
+        {
+          "id": "CVE-2026-112062",
+          "title": "lwIP 2.2.0 - 2.2.1 Stack Out-of-Bounds Write via mDNS Search Response Handler",
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-112062"
+          ]
+        },
+        {
+          "id": "CVE-2026-119053",
+          "title": "lwIP 2.0.0 through 2.2.1 SNMP Agent Out-of-Bounds Read via snmp_pbuf_stream_writeto()",
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-119053"
+          ]
+        },
+        {
+          "id": "CVE-2026-8836",
+          "title": "lwIP snmpv3 USM snmp_msg.c snmp_parse_inbound_frame stack-based overflow",
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-8836"
           ]
         }
       ]

@@ -6,14 +6,14 @@
     "filename": "oss-openthread__ot-br-posix.cdx.json"
   },
   "summary": {
-    "fix": 2,
-    "look": 1,
+    "fix": 3,
+    "look": 0,
     "clear": 0,
     "unwatched": 1,
-    "vulnerabilities": 27,
-    "nvd_would_report": 18,
-    "missed_by_nvd_scanners": 3,
-    "not_checked_against_nvd": 6
+    "vulnerabilities": 33,
+    "nvd_would_report": 19,
+    "missed_by_nvd_scanners": 7,
+    "not_checked_against_nvd": 7
   },
   "components": 4,
   "fix": [
@@ -348,14 +348,24 @@
           ]
         }
       ]
-    }
-  ],
-  "look": [
+    },
     {
       "name": "openthread",
       "version": "2026.09.0..2026.10.0",
-      "action": "Version numbers can't settle this. Have a look.",
+      "action": "No fixed version given. Read the advisory.",
       "vulns": [
+        {
+          "id": "CVE-2026-146831",
+          "title": "Reachable assertion (DoS) on a TCP listener via a SYN|RST segment in TCPlp",
+          "severity": "medium",
+          "vendor": "openthread",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://github.com/openthread/openthread/security/advisories/GHSA-cj89-m988-9wr8",
+            "https://www.cve.org/CVERecord?id=CVE-2026-146831"
+          ]
+        },
         {
           "id": "CVE-2023-2626",
           "title": "Missing Key ID Mode validation when processing 6LoWPAN frames",
@@ -419,6 +429,7 @@
       ]
     }
   ],
+  "look": [],
   "unwatched": [
     {
       "name": "ot-br-posix",
