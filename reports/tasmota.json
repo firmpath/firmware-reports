@@ -7,8 +7,8 @@
   },
   "summary": {
     "fix": 3,
-    "look": 4,
-    "clear": 3,
+    "look": 3,
+    "clear": 4,
     "unwatched": 14,
     "vulnerabilities": 52,
     "nvd_would_report": 17,
@@ -735,7 +735,7 @@
           "severity": "medium",
           "vendor": "openthread",
           "exploited": false,
-          "nvd_scanner": null,
+          "nvd_scanner": false,
           "links": [
             "https://github.com/openthread/openthread/security/advisories/GHSA-cj89-m988-9wr8",
             "https://www.cve.org/CVERecord?id=CVE-2026-146831"
@@ -758,25 +758,6 @@
           "links": [
             "https://www.espressif.com/sites/default/files/advisory_downloads/AR2023-008%20Security%20Advisory%20for%20WLAN%20FragAttacks%20EN.pdf",
             "https://www.cve.org/CVERecord?id=CVE-2020-26142"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "lwip",
-      "version": "2.2.0",
-      "action": "A vendor fork: check whether it carries the fixes",
-      "vulns": [
-        {
-          "id": "CVE-2020-22283",
-          "title": "Buffer overflow vulnerability via a crafted ICMPv6 message may lead to accessing sensitive information",
-          "severity": "high",
-          "vendor": "silabs",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2020-22283",
-            "https://www.cve.org/CVERecord?id=CVE-2020-22283"
           ]
         }
       ]
@@ -807,7 +788,7 @@
       "version": "v2.5.2-2-geeecc49ce8af",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -816,7 +797,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -825,7 +806,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -834,7 +815,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -843,7 +824,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -852,7 +833,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -861,7 +842,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -870,7 +851,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -879,7 +860,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -888,7 +869,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -897,7 +878,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },

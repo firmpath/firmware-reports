@@ -167,18 +167,6 @@
           ]
         },
         {
-          "id": "CVE-2026-25835",
-          "title": "PSA random generator cloning",
-          "severity": "high",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-25835",
-            "https://www.cve.org/CVERecord?id=CVE-2026-25835"
-          ]
-        },
-        {
           "id": "CVE-2026-34875",
           "title": "Buffer overflow in FFDH public key export",
           "severity": "high",
@@ -212,18 +200,6 @@
           "links": [
             "https://nvd.nist.gov/vuln/detail/CVE-2026-34876",
             "https://www.cve.org/CVERecord?id=CVE-2026-34876"
-          ]
-        },
-        {
-          "id": "CVE-2025-47917",
-          "title": "Misleading memory management in mbedtls_x509_string_to_names() leading to use-after-free or double-free",
-          "severity": "high",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2025-47917",
-            "https://www.cve.org/CVERecord?id=CVE-2025-47917"
           ]
         },
         {
@@ -296,6 +272,30 @@
           "links": [
             "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-sni-session-resumption-authentication-bypass/",
             "https://www.cve.org/CVERecord?id=CVE-2026-93776"
+          ]
+        },
+        {
+          "id": "CVE-2026-25835",
+          "title": "PSA random generator cloning",
+          "severity": "high",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-25835",
+            "https://www.cve.org/CVERecord?id=CVE-2026-25835"
+          ]
+        },
+        {
+          "id": "CVE-2025-47917",
+          "title": "Misleading memory management in mbedtls_x509_string_to_names() leading to use-after-free or double-free",
+          "severity": "high",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2025-47917",
+            "https://www.cve.org/CVERecord?id=CVE-2025-47917"
           ]
         },
         {
@@ -743,18 +743,6 @@
           ]
         },
         {
-          "id": "CVE-2026-34877",
-          "title": "Risk of insufficient protection of serialized session or context data leading to potential memory safety issues",
-          "severity": "low",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-34877",
-            "https://www.cve.org/CVERecord?id=CVE-2026-34877"
-          ]
-        },
-        {
           "id": "CVE-2026-25833",
           "title": "Buffer underflow in x509_inet_pton_ipv6()",
           "severity": "low",
@@ -764,6 +752,18 @@
           "links": [
             "https://nvd.nist.gov/vuln/detail/CVE-2026-25833",
             "https://www.cve.org/CVERecord?id=CVE-2026-25833"
+          ]
+        },
+        {
+          "id": "CVE-2025-66442",
+          "title": "Compiler-induced constant-time violations in padding validation code when LLVM select-optimize is enabled",
+          "severity": "low",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2025-66442",
+            "https://www.cve.org/CVERecord?id=CVE-2025-66442"
           ]
         },
         {
@@ -779,15 +779,15 @@
           ]
         },
         {
-          "id": "CVE-2025-66442",
-          "title": "Compiler-induced constant-time violations in padding validation code when LLVM select-optimize is enabled",
+          "id": "CVE-2026-34877",
+          "title": "Risk of insufficient protection of serialized session or context data leading to potential memory safety issues",
           "severity": "low",
           "vendor": "mbedtls",
           "exploited": false,
           "nvd_scanner": true,
           "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2025-66442",
-            "https://www.cve.org/CVERecord?id=CVE-2025-66442"
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-34877",
+            "https://www.cve.org/CVERecord?id=CVE-2026-34877"
           ]
         }
       ]
@@ -963,7 +963,7 @@
       "version": "1.12.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -972,7 +972,7 @@
       "version": "0.25",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -981,7 +981,7 @@
       "version": "7398ccc91652a33483245200cfa1a83b073bc206",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -999,7 +999,7 @@
       "version": "0.6.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-15T09:47:36.409Z",
+        "checked_at": "2026-12-13T21:22:48.417Z",
         "records": 0
       }
     },
@@ -1008,7 +1008,7 @@
       "version": "1.20.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-15T09:47:36.409Z",
+        "checked_at": "2026-12-13T21:22:48.417Z",
         "records": 0
       }
     },
@@ -1017,7 +1017,7 @@
       "version": "1.13.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-15T09:47:36.409Z",
+        "checked_at": "2026-12-13T21:22:48.417Z",
         "records": 0
       }
     }

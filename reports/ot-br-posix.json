@@ -12,8 +12,8 @@
     "unwatched": 1,
     "vulnerabilities": 33,
     "nvd_would_report": 19,
-    "missed_by_nvd_scanners": 7,
-    "not_checked_against_nvd": 7
+    "missed_by_nvd_scanners": 8,
+    "not_checked_against_nvd": 6
   },
   "components": 4,
   "fix": [
@@ -360,7 +360,7 @@
           "severity": "medium",
           "vendor": "openthread",
           "exploited": false,
-          "nvd_scanner": null,
+          "nvd_scanner": false,
           "links": [
             "https://github.com/openthread/openthread/security/advisories/GHSA-cj89-m988-9wr8",
             "https://www.cve.org/CVERecord?id=CVE-2026-146831"

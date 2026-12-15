@@ -10,9 +10,9 @@
     "look": 11,
     "clear": 0,
     "unwatched": 64,
-    "vulnerabilities": 30,
-    "nvd_would_report": 27,
-    "missed_by_nvd_scanners": 3,
+    "vulnerabilities": 33,
+    "nvd_would_report": 29,
+    "missed_by_nvd_scanners": 4,
     "not_checked_against_nvd": 0
   },
   "components": 83,
@@ -20,7 +20,7 @@
     {
       "name": "libexpat",
       "version": "2.5.0",
-      "action": "Upgrade to 2.8.0 or later",
+      "action": "Upgrade to 2.8.3 or later",
       "vulns": [
         {
           "id": "CVE-2024-45491",
@@ -71,10 +71,22 @@
           ]
         },
         {
-          "id": "CVE-2026-118370",
-          "title": "libexpat through 2.9.0 contains a signed integer overflow vulnerability in storeAtts() in lib/xmlparse.c that allows att",
+          "id": "CVE-2026-66046",
+          "title": "Hitachi Energy RTU500 series CMU",
           "severity": "high",
-          "vendor": null,
+          "vendor": "Hitachi Energy",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-66046",
+            "https://www.cve.org/CVERecord?id=CVE-2026-66046"
+          ]
+        },
+        {
+          "id": "CVE-2026-118370",
+          "title": "Hitachi Energy RTU500 series CMU",
+          "severity": "high",
+          "vendor": "Hitachi Energy",
           "exploited": false,
           "nvd_scanner": true,
           "links": [
@@ -84,9 +96,9 @@
         },
         {
           "id": "CVE-2026-115506",
-          "title": "libexpat through 2.9.0 contains a denial of service vulnerability because billion laughs protection in accountingDiffTol",
+          "title": "Hitachi Energy RTU500 series CMU",
           "severity": "high",
-          "vendor": null,
+          "vendor": "Hitachi Energy",
           "exploited": false,
           "nvd_scanner": true,
           "links": [
@@ -96,9 +108,9 @@
         },
         {
           "id": "CVE-2026-117610",
-          "title": "libexpat through 2.9.0 contains a NULL pointer dereference vulnerability in externalEntityInitProcessor2() in lib/xmlpar",
+          "title": "Hitachi Energy RTU500 series CMU",
           "severity": "high",
-          "vendor": null,
+          "vendor": "Hitachi Energy",
           "exploited": false,
           "nvd_scanner": true,
           "links": [
@@ -143,15 +155,15 @@
           ]
         },
         {
-          "id": "CVE-2026-41080",
-          "title": "libexpat before 2.8.0 uses insufficient entropy, and thus hash flooding can occur via a crafted XML document.",
-          "severity": "low",
-          "vendor": null,
+          "id": "CVE-2026-72522",
+          "title": "Hitachi Energy RTU500 series CMU",
+          "severity": "medium",
+          "vendor": "Hitachi Energy",
           "exploited": false,
-          "nvd_scanner": true,
+          "nvd_scanner": false,
           "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-41080",
-            "https://www.cve.org/CVERecord?id=CVE-2026-41080"
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-72522",
+            "https://www.cve.org/CVERecord?id=CVE-2026-72522"
           ]
         },
         {
@@ -164,6 +176,30 @@
           "links": [
             "https://nvd.nist.gov/vuln/detail/CVE-2025-66382",
             "https://www.cve.org/CVERecord?id=CVE-2025-66382"
+          ]
+        },
+        {
+          "id": "CVE-2026-41080",
+          "title": "Hitachi Energy RTU500 series CMU",
+          "severity": "low",
+          "vendor": "Hitachi Energy",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-41080",
+            "https://www.cve.org/CVERecord?id=CVE-2026-41080"
+          ]
+        },
+        {
+          "id": "CVE-2026-45186",
+          "title": "Hitachi Energy RTU500 series CMU",
+          "severity": "low",
+          "vendor": "Hitachi Energy",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-45186",
+            "https://www.cve.org/CVERecord?id=CVE-2026-45186"
           ]
         }
       ]
@@ -524,18 +560,6 @@
           ]
         },
         {
-          "id": "CVE-2022-46393",
-          "title": "Potential heap overflow for certain configurations of Mbed TLS before 2.28.2 and 3.3.0",
-          "severity": "high",
-          "vendor": "silabs",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2022-46393",
-            "https://www.cve.org/CVERecord?id=CVE-2022-46393"
-          ]
-        },
-        {
           "id": "CVE-2026-93844",
           "title": "Use-after-free in TLS 1.2 clients in renegotiation with variable buffer length",
           "severity": "high",
@@ -608,30 +632,6 @@
           ]
         },
         {
-          "id": "CVE-2026-25835",
-          "title": "PSA random generator cloning",
-          "severity": "high",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-25835",
-            "https://www.cve.org/CVERecord?id=CVE-2026-25835"
-          ]
-        },
-        {
-          "id": "CVE-2025-47917",
-          "title": "Misleading memory management in mbedtls_x509_string_to_names() leading to use-after-free or double-free",
-          "severity": "high",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2025-47917",
-            "https://www.cve.org/CVERecord?id=CVE-2025-47917"
-          ]
-        },
-        {
           "id": "CVE-2025-27809",
           "title": "TLS clients may unwittingly skip server authentication when mbedtls_ssl_set_hostname() is not called",
           "severity": "high",
@@ -701,6 +701,42 @@
           "links": [
             "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-sni-session-resumption-authentication-bypass/",
             "https://www.cve.org/CVERecord?id=CVE-2026-93776"
+          ]
+        },
+        {
+          "id": "CVE-2026-25835",
+          "title": "PSA random generator cloning",
+          "severity": "high",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-25835",
+            "https://www.cve.org/CVERecord?id=CVE-2026-25835"
+          ]
+        },
+        {
+          "id": "CVE-2025-47917",
+          "title": "Misleading memory management in mbedtls_x509_string_to_names() leading to use-after-free or double-free",
+          "severity": "high",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2025-47917",
+            "https://www.cve.org/CVERecord?id=CVE-2025-47917"
+          ]
+        },
+        {
+          "id": "CVE-2022-46393",
+          "title": "Potential heap overflow for certain configurations of Mbed TLS before 2.28.2 and 3.3.0",
+          "severity": "high",
+          "vendor": "silabs",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2022-46393",
+            "https://www.cve.org/CVERecord?id=CVE-2022-46393"
           ]
         },
         {
@@ -1136,30 +1172,6 @@
           ]
         },
         {
-          "id": "CVE-2026-34877",
-          "title": "Risk of insufficient protection of serialized session or context data leading to potential memory safety issues",
-          "severity": "low",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-34877",
-            "https://www.cve.org/CVERecord?id=CVE-2026-34877"
-          ]
-        },
-        {
-          "id": "CVE-2026-34871",
-          "title": "Entropy on Linux can fall back to /dev/urandom",
-          "severity": "low",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-34871",
-            "https://www.cve.org/CVERecord?id=CVE-2026-34871"
-          ]
-        },
-        {
           "id": "CVE-2024-45157",
           "title": "CTR_DRBG prioritized over HMAC_DRBG as the PSA DRBG",
           "severity": "low",
@@ -1193,6 +1205,30 @@
           "links": [
             "https://nvd.nist.gov/vuln/detail/CVE-2025-66442",
             "https://www.cve.org/CVERecord?id=CVE-2025-66442"
+          ]
+        },
+        {
+          "id": "CVE-2026-34871",
+          "title": "Entropy on Linux can fall back to /dev/urandom",
+          "severity": "low",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-34871",
+            "https://www.cve.org/CVERecord?id=CVE-2026-34871"
+          ]
+        },
+        {
+          "id": "CVE-2026-34877",
+          "title": "Risk of insufficient protection of serialized session or context data leading to potential memory safety issues",
+          "severity": "low",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-34877",
+            "https://www.cve.org/CVERecord?id=CVE-2026-34877"
           ]
         }
       ]
@@ -1390,18 +1426,6 @@
       "action": "A vendor fork: check whether it carries the fixes",
       "vulns": [
         {
-          "id": "CVE-2020-22283",
-          "title": "Buffer overflow vulnerability via a crafted ICMPv6 message may lead to accessing sensitive information",
-          "severity": "high",
-          "vendor": "silabs",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2020-22283",
-            "https://www.cve.org/CVERecord?id=CVE-2020-22283"
-          ]
-        },
-        {
           "id": "CVE-2020-22284",
           "title": "Buffer overread vulnerability allows attackers to access sensitive information",
           "severity": "high",
@@ -1411,6 +1435,18 @@
           "links": [
             "https://nvd.nist.gov/vuln/detail/CVE-2020-22284",
             "https://www.cve.org/CVERecord?id=CVE-2020-22284"
+          ]
+        },
+        {
+          "id": "CVE-2020-22283",
+          "title": "Buffer overflow vulnerability via a crafted ICMPv6 message may lead to accessing sensitive information",
+          "severity": "high",
+          "vendor": "silabs",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2020-22283",
+            "https://www.cve.org/CVERecord?id=CVE-2020-22283"
           ]
         }
       ]
@@ -1558,27 +1594,27 @@
           ]
         },
         {
-          "id": "CVE-2026-146831",
-          "title": "Reachable assertion (DoS) on a TCP listener via a SYN|RST segment in TCPlp",
-          "severity": "medium",
-          "vendor": "openthread",
-          "exploited": false,
-          "nvd_scanner": null,
-          "links": [
-            "https://github.com/openthread/openthread/security/advisories/GHSA-cj89-m988-9wr8",
-            "https://www.cve.org/CVERecord?id=CVE-2026-146831"
-          ]
-        },
-        {
           "id": "CVE-2026-125286",
           "title": "Use of OpenThread key mode 0 outside of commissioning window leads to assert",
           "severity": "medium",
           "vendor": "silabs",
           "exploited": false,
-          "nvd_scanner": null,
+          "nvd_scanner": false,
           "links": [
             "https://raw.githubusercontent.com/SiliconLabsSoftware/docs-security-advisories/main/Advisories/80000000-80000099/A-80000088.md",
             "https://www.cve.org/CVERecord?id=CVE-2026-125286"
+          ]
+        },
+        {
+          "id": "CVE-2026-146831",
+          "title": "Reachable assertion (DoS) on a TCP listener via a SYN|RST segment in TCPlp",
+          "severity": "medium",
+          "vendor": "openthread",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/openthread/openthread/security/advisories/GHSA-cj89-m988-9wr8",
+            "https://www.cve.org/CVERecord?id=CVE-2026-146831"
           ]
         }
       ]
@@ -1800,7 +1836,7 @@
       "version": "fe873c9",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1809,7 +1845,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1818,7 +1854,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1827,7 +1863,7 @@
       "version": "1.0.3",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1836,7 +1872,7 @@
       "version": "1.1.4",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1845,7 +1881,7 @@
       "version": "968a684",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1854,7 +1890,7 @@
       "version": "6d1f14a",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1863,7 +1899,7 @@
       "version": "f4a1d27",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1872,7 +1908,7 @@
       "version": "6.18.5",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1890,7 +1926,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1899,7 +1935,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1908,7 +1944,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1917,8 +1953,8 @@
       "version": "2.4.5",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
-        "records": 976
+        "checked_at": "2026-12-14T08:01:37.597Z",
+        "records": 1067
       }
     },
     {
@@ -1926,7 +1962,7 @@
       "version": "1.3.2",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1935,7 +1971,7 @@
       "version": "1.0.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1944,7 +1980,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1953,7 +1989,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1962,7 +1998,7 @@
       "version": "2.5.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1971,7 +2007,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1980,7 +2016,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1989,7 +2025,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1998,7 +2034,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2007,7 +2043,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2016,7 +2052,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2025,7 +2061,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2034,7 +2070,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2043,7 +2079,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2052,7 +2088,7 @@
       "version": "3.1.2",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2061,7 +2097,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2070,7 +2106,7 @@
       "version": "2.2.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2079,7 +2115,7 @@
       "version": "f96fd6a",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2088,7 +2124,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2097,7 +2133,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2106,7 +2142,7 @@
       "version": "b9dd7a1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2115,7 +2151,7 @@
       "version": "8.0.1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2124,7 +2160,7 @@
       "version": "3.3.2",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 1
       }
     },
@@ -2133,8 +2169,8 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
-        "records": 745
+        "checked_at": "2026-12-14T08:01:37.597Z",
+        "records": 775
       }
     },
     {
@@ -2142,7 +2178,7 @@
       "version": "3.9.15",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2151,7 +2187,7 @@
       "version": "1.0.1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2160,7 +2196,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2169,7 +2205,7 @@
       "version": "arduinov3",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -2178,7 +2214,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 9
       }
     },
@@ -2349,7 +2385,7 @@
       "version": "2.9.5",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-15T09:47:36.409Z",
+        "checked_at": "2026-12-13T21:22:48.417Z",
         "records": 0
       }
     },
@@ -2358,7 +2394,7 @@
       "version": "0.3.1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-15T09:47:36.409Z",
+        "checked_at": "2026-12-13T21:22:48.417Z",
         "records": 0
       }
     },
@@ -2367,7 +2403,7 @@
       "version": "1ac24f4",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-15T09:47:36.409Z",
+        "checked_at": "2026-12-13T21:22:48.417Z",
         "records": 6
       }
     }

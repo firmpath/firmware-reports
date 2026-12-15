@@ -7,8 +7,8 @@
   },
   "summary": {
     "fix": 4,
-    "look": 5,
-    "clear": 3,
+    "look": 4,
+    "clear": 4,
     "unwatched": 26,
     "vulnerabilities": 73,
     "nvd_would_report": 33,
@@ -587,15 +587,15 @@
           ]
         },
         {
-          "id": "CVE-2026-34877",
-          "title": "Risk of insufficient protection of serialized session or context data leading to potential memory safety issues",
+          "id": "CVE-2025-66442",
+          "title": "Compiler-induced constant-time violations in padding validation code when LLVM select-optimize is enabled",
           "severity": "low",
           "vendor": "mbedtls",
           "exploited": false,
           "nvd_scanner": true,
           "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-34877",
-            "https://www.cve.org/CVERecord?id=CVE-2026-34877"
+            "https://nvd.nist.gov/vuln/detail/CVE-2025-66442",
+            "https://www.cve.org/CVERecord?id=CVE-2025-66442"
           ]
         },
         {
@@ -611,15 +611,15 @@
           ]
         },
         {
-          "id": "CVE-2025-66442",
-          "title": "Compiler-induced constant-time violations in padding validation code when LLVM select-optimize is enabled",
+          "id": "CVE-2026-34877",
+          "title": "Risk of insufficient protection of serialized session or context data leading to potential memory safety issues",
           "severity": "low",
           "vendor": "mbedtls",
           "exploited": false,
           "nvd_scanner": true,
           "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2025-66442",
-            "https://www.cve.org/CVERecord?id=CVE-2025-66442"
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-34877",
+            "https://www.cve.org/CVERecord?id=CVE-2026-34877"
           ]
         }
       ]
@@ -924,25 +924,6 @@
   ],
   "look": [
     {
-      "name": "lwip",
-      "version": "2.2.0",
-      "action": "A vendor fork: check whether it carries the fixes",
-      "vulns": [
-        {
-          "id": "CVE-2020-22283",
-          "title": "Buffer overflow vulnerability via a crafted ICMPv6 message may lead to accessing sensitive information",
-          "severity": "high",
-          "vendor": "silabs",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2020-22283",
-            "https://www.cve.org/CVERecord?id=CVE-2020-22283"
-          ]
-        }
-      ]
-    },
-    {
       "name": "asynctcp",
       "version": null,
       "action": "Move to a supported release: all is out of support",
@@ -1085,27 +1066,27 @@
           ]
         },
         {
-          "id": "CVE-2026-146831",
-          "title": "Reachable assertion (DoS) on a TCP listener via a SYN|RST segment in TCPlp",
-          "severity": "medium",
-          "vendor": "openthread",
-          "exploited": false,
-          "nvd_scanner": null,
-          "links": [
-            "https://github.com/openthread/openthread/security/advisories/GHSA-cj89-m988-9wr8",
-            "https://www.cve.org/CVERecord?id=CVE-2026-146831"
-          ]
-        },
-        {
           "id": "CVE-2026-125286",
           "title": "Use of OpenThread key mode 0 outside of commissioning window leads to assert",
           "severity": "medium",
           "vendor": "silabs",
           "exploited": false,
-          "nvd_scanner": null,
+          "nvd_scanner": false,
           "links": [
             "https://raw.githubusercontent.com/SiliconLabsSoftware/docs-security-advisories/main/Advisories/80000000-80000099/A-80000088.md",
             "https://www.cve.org/CVERecord?id=CVE-2026-125286"
+          ]
+        },
+        {
+          "id": "CVE-2026-146831",
+          "title": "Reachable assertion (DoS) on a TCP listener via a SYN|RST segment in TCPlp",
+          "severity": "medium",
+          "vendor": "openthread",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/openthread/openthread/security/advisories/GHSA-cj89-m988-9wr8",
+            "https://www.cve.org/CVERecord?id=CVE-2026-146831"
           ]
         }
       ]
@@ -1179,7 +1160,7 @@
       "version": "0.2.0..0.2.1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1188,7 +1169,7 @@
       "version": "1.7.6",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1197,7 +1178,7 @@
       "version": "v2.5.2-2-geeecc49ce8af",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1206,7 +1187,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1215,7 +1196,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1224,7 +1205,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1233,7 +1214,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1242,7 +1223,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1251,7 +1232,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1260,7 +1241,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1269,7 +1250,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1278,7 +1259,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1287,7 +1268,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1296,7 +1277,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1305,7 +1286,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1314,7 +1295,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1323,7 +1304,7 @@
       "version": "4.4.1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1332,7 +1313,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1341,7 +1322,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1386,7 +1367,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-15T09:47:36.409Z",
+        "checked_at": "2026-12-13T21:22:48.417Z",
         "records": 0
       }
     },
@@ -1395,7 +1376,7 @@
       "version": "7c6e0ce3ad6bf8f51735367ad605bd210f95ce35",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-15T09:47:36.409Z",
+        "checked_at": "2026-12-13T21:22:48.417Z",
         "records": 0
       }
     },
@@ -1404,7 +1385,7 @@
       "version": "1.0.0..1.0.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-15T09:47:36.409Z",
+        "checked_at": "2026-12-13T21:22:48.417Z",
         "records": 0
       }
     }

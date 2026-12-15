@@ -7,12 +7,12 @@
   },
   "summary": {
     "fix": 6,
-    "look": 8,
-    "clear": 3,
+    "look": 7,
+    "clear": 4,
     "unwatched": 35,
-    "vulnerabilities": 73,
+    "vulnerabilities": 74,
     "nvd_would_report": 37,
-    "missed_by_nvd_scanners": 36,
+    "missed_by_nvd_scanners": 37,
     "not_checked_against_nvd": 0
   },
   "components": 52,
@@ -459,7 +459,7 @@
     {
       "name": "libexpat",
       "version": "2.5.0",
-      "action": "Upgrade to 2.8.1 or later",
+      "action": "Upgrade to 2.8.3 or later",
       "vulns": [
         {
           "id": "CVE-2024-45491",
@@ -507,18 +507,6 @@
           "links": [
             "https://nvd.nist.gov/vuln/detail/CVE-2024-45490",
             "https://www.cve.org/CVERecord?id=CVE-2024-45490"
-          ]
-        },
-        {
-          "id": "CVE-2024-28757",
-          "title": "Siemens SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP",
-          "severity": "high",
-          "vendor": "Siemens",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2024-28757",
-            "https://www.cve.org/CVERecord?id=CVE-2024-28757"
           ]
         },
         {
@@ -570,6 +558,18 @@
           ]
         },
         {
+          "id": "CVE-2024-28757",
+          "title": "Siemens SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP",
+          "severity": "high",
+          "vendor": "Siemens",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-28757",
+            "https://www.cve.org/CVERecord?id=CVE-2024-28757"
+          ]
+        },
+        {
           "id": "CVE-2024-50602",
           "title": "An issue was discovered in libexpat before 2.6.4. There is a crash within the XML_ResumeParser function because XML_Stop",
           "severity": "medium",
@@ -591,6 +591,18 @@
           "links": [
             "https://nvd.nist.gov/vuln/detail/CVE-2023-52426",
             "https://www.cve.org/CVERecord?id=CVE-2023-52426"
+          ]
+        },
+        {
+          "id": "CVE-2026-72522",
+          "title": "Hitachi Energy RTU500 series CMU",
+          "severity": "medium",
+          "vendor": "Hitachi Energy",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-72522",
+            "https://www.cve.org/CVERecord?id=CVE-2026-72522"
           ]
         },
         {
@@ -1007,7 +1019,7 @@
           "severity": "medium",
           "vendor": "openthread",
           "exploited": false,
-          "nvd_scanner": null,
+          "nvd_scanner": false,
           "links": [
             "https://github.com/openthread/openthread/security/advisories/GHSA-cj89-m988-9wr8",
             "https://www.cve.org/CVERecord?id=CVE-2026-146831"
@@ -1030,25 +1042,6 @@
           "links": [
             "https://www.espressif.com/sites/default/files/advisory_downloads/AR2023-008%20Security%20Advisory%20for%20WLAN%20FragAttacks%20EN.pdf",
             "https://www.cve.org/CVERecord?id=CVE-2020-26142"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "lwip",
-      "version": "2.2.0",
-      "action": "A vendor fork: check whether it carries the fixes",
-      "vulns": [
-        {
-          "id": "CVE-2020-22283",
-          "title": "Buffer overflow vulnerability via a crafted ICMPv6 message may lead to accessing sensitive information",
-          "severity": "high",
-          "vendor": "silabs",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2020-22283",
-            "https://www.cve.org/CVERecord?id=CVE-2020-22283"
           ]
         }
       ]
@@ -1215,7 +1208,7 @@
       "version": "2.0.2",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1224,7 +1217,7 @@
       "version": "1.15.5",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1233,7 +1226,7 @@
       "version": "6.20.1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1242,7 +1235,7 @@
       "version": "0.04..1.0.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1260,7 +1253,7 @@
       "version": "v2.5.2-2-geeecc49ce8af",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1269,7 +1262,7 @@
       "version": "0.0.8",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 1
       }
     },
@@ -1278,7 +1271,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1287,7 +1280,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1296,7 +1289,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1305,7 +1298,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1314,7 +1307,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1323,7 +1316,7 @@
       "version": "2.4.3",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1332,7 +1325,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1341,7 +1334,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1350,7 +1343,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1359,7 +1352,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1368,7 +1361,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1377,7 +1370,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1386,7 +1379,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1395,7 +1388,7 @@
       "version": "0.0.7",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 0
       }
     },
@@ -1404,7 +1397,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 1
       }
     },
@@ -1413,7 +1406,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-14T08:01:37.597Z",
         "records": 9
       }
     },
@@ -1422,7 +1415,7 @@
       "version": "8.4.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-15T09:47:36.409Z",
+        "checked_at": "2026-12-13T21:22:48.417Z",
         "records": 0
       }
     },
@@ -1494,7 +1487,7 @@
       "version": "0.0.2",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-15T09:47:36.409Z",
+        "checked_at": "2026-12-13T21:22:48.417Z",
         "records": 0
       }
     },
@@ -1503,7 +1496,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-15T09:47:36.409Z",
+        "checked_at": "2026-12-13T21:22:48.417Z",
         "records": 0
       }
     },
@@ -1521,7 +1514,7 @@
       "version": "1.4.7",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-15T09:47:36.409Z",
+        "checked_at": "2026-12-13T21:22:48.417Z",
         "records": 0
       }
     }
