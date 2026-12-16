@@ -2078,7 +2078,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-15T08:28:56.136Z",
         "records": 0
       }
     },
@@ -2087,7 +2087,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-15T08:28:56.136Z",
         "records": 0
       }
     },
@@ -2096,7 +2096,7 @@
       "version": "1.1..",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-15T08:28:56.136Z",
         "records": 0
       }
     },
@@ -2105,7 +2105,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-15T08:28:56.136Z",
         "records": 0
       }
     },
@@ -2123,7 +2123,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-15T08:28:56.136Z",
         "records": 0
       }
     },
@@ -2132,7 +2132,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-15T08:28:56.136Z",
         "records": 0
       }
     },
@@ -2141,7 +2141,7 @@
       "version": "7.7.1..7.8.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-15T08:28:56.136Z",
         "records": 0
       }
     },
@@ -2150,7 +2150,7 @@
       "version": "1.0.2",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-20T08:04:10.512Z",
+        "checked_at": "2026-12-15T08:28:56.136Z",
         "records": 0
       }
     },
@@ -2159,7 +2159,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-21T07:27:19.549Z",
+        "checked_at": "2026-12-15T08:28:56.136Z",
         "records": 0
       }
     },
@@ -2168,7 +2168,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-21T07:27:19.549Z",
+        "checked_at": "2026-12-15T08:28:56.136Z",
         "records": 0
       }
     },
@@ -2177,8 +2177,8 @@
       "version": "0.2-255-g0dbb3f71c5f6",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-11-21T07:27:19.549Z",
-        "records": 0
+        "checked_at": "2026-12-15T08:28:56.136Z",
+        "records": 1
       }
     },
     {
