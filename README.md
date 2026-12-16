@@ -10,21 +10,21 @@ Firmpath.
 | Project | NVD scanner | Firmpath | Not reported by NVD scanners | |
 |---|---:|---:|---:|---|
 | [Flipper Zero](https://app.firmpath.dev/reports/flipper-zero) | 31 | **74** | 43 | [data](reports/flipper-zero.json) |
-| [MeshCore](https://app.firmpath.dev/reports/meshcore) | 61 | **104** | 43 | [data](reports/meshcore.json) |
+| [MeshCore](https://app.firmpath.dev/reports/meshcore) | 59 | **101** | 42 | [data](reports/meshcore.json) |
 | [SlimeVR Tracker](https://app.firmpath.dev/reports/slimevr) | 66 | **107** | 41 | [data](reports/slimevr.json) |
 | [FluidNC](https://app.firmpath.dev/reports/fluidnc) | 33 | **73** | 40 | [data](reports/fluidnc.json) |
 | [OpenBeken](https://app.firmpath.dev/reports/openbeken) | 32 | **72** | 40 | [data](reports/openbeken.json) |
 | [WLED](https://app.firmpath.dev/reports/wled) | 27 | **67** | 40 | [data](reports/wled.json) |
 | [ESPHome](https://app.firmpath.dev/reports/esphome) | 17 | **56** | 39 | [data](reports/esphome.json) |
-| [OpenEVSE](https://app.firmpath.dev/reports/openevse) | 37 | **74** | 37 | [data](reports/openevse.json) |
 | [ESPEasy](https://app.firmpath.dev/reports/espeasy) | 17 | **53** | 36 | [data](reports/espeasy.json) |
+| [OpenEVSE](https://app.firmpath.dev/reports/openevse) | 35 | **71** | 36 | [data](reports/openevse.json) |
 | [MicroPython](https://app.firmpath.dev/reports/micropython) | 4 | **43** | 35 | [data](reports/micropython.json) |
 | [Tasmota](https://app.firmpath.dev/reports/tasmota) | 17 | **52** | 35 | [data](reports/tasmota.json) |
-| [OpenDTU](https://app.firmpath.dev/reports/opendtu) | 58 | **88** | 30 | [data](reports/opendtu.json) |
-| [OpenShock](https://app.firmpath.dev/reports/openshock) | 58 | **88** | 30 | [data](reports/openshock.json) |
+| [OpenDTU](https://app.firmpath.dev/reports/opendtu) | 56 | **85** | 29 | [data](reports/opendtu.json) |
+| [OpenShock](https://app.firmpath.dev/reports/openshock) | 56 | **85** | 29 | [data](reports/openshock.json) |
 | [PX4 Autopilot](https://app.firmpath.dev/reports/px4) | 2 | **13** | 9 | [data](reports/px4.json) |
 | [OpenThread Border Router](https://app.firmpath.dev/reports/ot-br-posix) | 19 | **33** | 8 | [data](reports/ot-br-posix.json) |
-| [OpenMQTTGateway](https://app.firmpath.dev/reports/openmqttgateway) | 29 | **33** | 4 | [data](reports/openmqttgateway.json) |
+| [OpenMQTTGateway](https://app.firmpath.dev/reports/openmqttgateway) | 27 | **30** | 3 | [data](reports/openmqttgateway.json) |
 | [PebbleOS](https://app.firmpath.dev/reports/pebbleos) | 0 | **3** | 3 | [data](reports/pebbleos.json) |
 | [Crazyflie](https://app.firmpath.dev/reports/crazyflie) | 10 | **11** | 1 | [data](reports/crazyflie.json) |
 | [Raspberry Pi Debug Probe](https://app.firmpath.dev/reports/debugprobe) | 6 | **7** | 1 | [data](reports/debugprobe.json) |

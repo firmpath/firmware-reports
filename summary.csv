@@ -1,20 +1,20 @@
 slug,project,repository,nvd_scanner,firmpath,missed_by_nvd_scanners,not_checked_against_nvd,packages_to_upgrade,packages_to_look_at,components
 flipper-zero,Flipper Zero,https://github.com/flipperdevices/flipperzero-firmware,31,74,43,0,3,1,11
-meshcore,MeshCore,https://github.com/meshcore-dev/MeshCore,61,104,43,0,8,6,82
+meshcore,MeshCore,https://github.com/meshcore-dev/MeshCore,59,101,42,0,8,6,82
 slimevr,SlimeVR Tracker,https://github.com/SlimeVR/SlimeVR-Tracker-ESP,66,107,41,0,8,6,46
 fluidnc,FluidNC,https://github.com/bdring/FluidNC,33,73,40,0,4,4,38
 openbeken,OpenBeken,https://github.com/openshwprojects/OpenBK7231T_App,32,72,40,0,4,3,47
 wled,WLED,https://github.com/wled/WLED,27,67,40,0,4,7,45
 esphome,ESPHome,https://github.com/esphome/esphome,17,56,39,0,5,9,99
-openevse,OpenEVSE,https://github.com/OpenEVSE/openevse_esp32_firmware,37,74,37,0,6,7,52
 espeasy,ESPEasy,https://github.com/letscontrolit/ESPEasy,17,53,36,0,4,3,33
+openevse,OpenEVSE,https://github.com/OpenEVSE/openevse_esp32_firmware,35,71,36,0,6,7,52
 micropython,MicroPython,https://github.com/micropython/micropython,4,43,35,4,3,4,39
 tasmota,Tasmota,https://github.com/arendst/Tasmota,17,52,35,0,3,3,24
-opendtu,OpenDTU,https://github.com/tbnobody/OpenDTU,58,88,30,0,7,8,37
-openshock,OpenShock,https://github.com/OpenShock/Firmware,58,88,30,0,7,8,31
+opendtu,OpenDTU,https://github.com/tbnobody/OpenDTU,56,85,29,0,7,8,37
+openshock,OpenShock,https://github.com/OpenShock/Firmware,56,85,29,0,7,8,31
 px4,PX4 Autopilot,https://github.com/PX4/PX4-Autopilot,2,13,9,2,2,4,27
 ot-br-posix,OpenThread Border Router,https://github.com/openthread/ot-br-posix,19,33,8,6,3,0,4
-openmqttgateway,OpenMQTTGateway,https://github.com/1technophile/OpenMQTTGateway,29,33,4,0,8,11,83
+openmqttgateway,OpenMQTTGateway,https://github.com/1technophile/OpenMQTTGateway,27,30,3,0,8,11,83
 pebbleos,PebbleOS,https://github.com/coredevices/PebbleOS,0,3,3,0,1,3,13
 crazyflie,Crazyflie,https://github.com/bitcraze/crazyflie-firmware,10,11,1,0,1,0,3
 debugprobe,Raspberry Pi Debug Probe,https://github.com/raspberrypi/debugprobe,6,7,1,0,1,0,1
