@@ -10,9 +10,9 @@
     "look": 6,
     "clear": 4,
     "unwatched": 28,
-    "vulnerabilities": 107,
-    "nvd_would_report": 66,
-    "missed_by_nvd_scanners": 41,
+    "vulnerabilities": 104,
+    "nvd_would_report": 64,
+    "missed_by_nvd_scanners": 40,
     "not_checked_against_nvd": 0
   },
   "components": 46,
@@ -793,193 +793,6 @@
       ]
     },
     {
-      "name": "libexpat",
-      "version": "2.5.0",
-      "action": "Upgrade to 2.8.3 or later",
-      "vulns": [
-        {
-          "id": "CVE-2024-45491",
-          "title": "An issue was discovered in libexpat before 2.6.3. dtdCopy in xmlparse.c can have an integer overflow for nDefaultAtts on",
-          "severity": "critical",
-          "vendor": null,
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2024-45491",
-            "https://www.cve.org/CVERecord?id=CVE-2024-45491"
-          ]
-        },
-        {
-          "id": "CVE-2024-45492",
-          "title": "An issue was discovered in libexpat before 2.6.3. nextScaffoldPart in xmlparse.c can have an integer overflow for m_grou",
-          "severity": "critical",
-          "vendor": null,
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2024-45492",
-            "https://www.cve.org/CVERecord?id=CVE-2024-45492"
-          ]
-        },
-        {
-          "id": "CVE-2023-52425",
-          "title": "libexpat through 2.5.0 allows a denial of service (resource consumption) because many full reparsings are required in th",
-          "severity": "high",
-          "vendor": null,
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2023-52425",
-            "https://www.cve.org/CVERecord?id=CVE-2023-52425"
-          ]
-        },
-        {
-          "id": "CVE-2024-45490",
-          "title": "An issue was discovered in libexpat before 2.6.3. xmlparse.c does not reject a negative length for XML_ParseBuffer.",
-          "severity": "high",
-          "vendor": null,
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2024-45490",
-            "https://www.cve.org/CVERecord?id=CVE-2024-45490"
-          ]
-        },
-        {
-          "id": "CVE-2026-66046",
-          "title": "Hitachi Energy RTU500 series CMU",
-          "severity": "high",
-          "vendor": "Hitachi Energy",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-66046",
-            "https://www.cve.org/CVERecord?id=CVE-2026-66046"
-          ]
-        },
-        {
-          "id": "CVE-2026-118370",
-          "title": "Hitachi Energy RTU500 series CMU",
-          "severity": "high",
-          "vendor": "Hitachi Energy",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-118370",
-            "https://www.cve.org/CVERecord?id=CVE-2026-118370"
-          ]
-        },
-        {
-          "id": "CVE-2026-115506",
-          "title": "Hitachi Energy RTU500 series CMU",
-          "severity": "high",
-          "vendor": "Hitachi Energy",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-115506",
-            "https://www.cve.org/CVERecord?id=CVE-2026-115506"
-          ]
-        },
-        {
-          "id": "CVE-2026-117610",
-          "title": "Hitachi Energy RTU500 series CMU",
-          "severity": "high",
-          "vendor": "Hitachi Energy",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-117610",
-            "https://www.cve.org/CVERecord?id=CVE-2026-117610"
-          ]
-        },
-        {
-          "id": "CVE-2024-28757",
-          "title": "Siemens SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP",
-          "severity": "high",
-          "vendor": "Siemens",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2024-28757",
-            "https://www.cve.org/CVERecord?id=CVE-2024-28757"
-          ]
-        },
-        {
-          "id": "CVE-2024-50602",
-          "title": "An issue was discovered in libexpat before 2.6.4. There is a crash within the XML_ResumeParser function because XML_Stop",
-          "severity": "medium",
-          "vendor": null,
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2024-50602",
-            "https://www.cve.org/CVERecord?id=CVE-2024-50602"
-          ]
-        },
-        {
-          "id": "CVE-2023-52426",
-          "title": "libexpat through 2.5.0 allows recursive XML Entity Expansion if XML_DTD is undefined at compile time.",
-          "severity": "medium",
-          "vendor": null,
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2023-52426",
-            "https://www.cve.org/CVERecord?id=CVE-2023-52426"
-          ]
-        },
-        {
-          "id": "CVE-2026-72522",
-          "title": "Hitachi Energy RTU500 series CMU",
-          "severity": "medium",
-          "vendor": "Hitachi Energy",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-72522",
-            "https://www.cve.org/CVERecord?id=CVE-2026-72522"
-          ]
-        },
-        {
-          "id": "CVE-2025-66382",
-          "title": "Siemens SINEC OS",
-          "severity": "low",
-          "vendor": "Siemens",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2025-66382",
-            "https://www.cve.org/CVERecord?id=CVE-2025-66382"
-          ]
-        },
-        {
-          "id": "CVE-2026-41080",
-          "title": "Hitachi Energy RTU500 series CMU",
-          "severity": "low",
-          "vendor": "Hitachi Energy",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-41080",
-            "https://www.cve.org/CVERecord?id=CVE-2026-41080"
-          ]
-        },
-        {
-          "id": "CVE-2026-45186",
-          "title": "Hitachi Energy RTU500 series CMU",
-          "severity": "low",
-          "vendor": "Hitachi Energy",
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-45186",
-            "https://www.cve.org/CVERecord?id=CVE-2026-45186"
-          ]
-        }
-      ]
-    },
-    {
       "name": "nimble",
       "version": "1.5.0",
       "action": "Upgrade to 1.10.0 or later",
@@ -1150,6 +963,157 @@
           "links": [
             "https://nvd.nist.gov/vuln/detail/CVE-2025-53470",
             "https://www.cve.org/CVERecord?id=CVE-2025-53470"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libexpat",
+      "version": "2.5.0",
+      "action": "Upgrade to 2.8.0 or later",
+      "vulns": [
+        {
+          "id": "CVE-2024-45491",
+          "title": "An issue was discovered in libexpat before 2.6.3. dtdCopy in xmlparse.c can have an integer overflow for nDefaultAtts on",
+          "severity": "critical",
+          "vendor": null,
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-45491",
+            "https://www.cve.org/CVERecord?id=CVE-2024-45491"
+          ]
+        },
+        {
+          "id": "CVE-2024-45492",
+          "title": "An issue was discovered in libexpat before 2.6.3. nextScaffoldPart in xmlparse.c can have an integer overflow for m_grou",
+          "severity": "critical",
+          "vendor": null,
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-45492",
+            "https://www.cve.org/CVERecord?id=CVE-2024-45492"
+          ]
+        },
+        {
+          "id": "CVE-2023-52425",
+          "title": "libexpat through 2.5.0 allows a denial of service (resource consumption) because many full reparsings are required in th",
+          "severity": "high",
+          "vendor": null,
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2023-52425",
+            "https://www.cve.org/CVERecord?id=CVE-2023-52425"
+          ]
+        },
+        {
+          "id": "CVE-2024-45490",
+          "title": "An issue was discovered in libexpat before 2.6.3. xmlparse.c does not reject a negative length for XML_ParseBuffer.",
+          "severity": "high",
+          "vendor": null,
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-45490",
+            "https://www.cve.org/CVERecord?id=CVE-2024-45490"
+          ]
+        },
+        {
+          "id": "CVE-2026-118370",
+          "title": "Hitachi Energy RTU500 series CMU",
+          "severity": "high",
+          "vendor": "Hitachi Energy",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-118370",
+            "https://www.cve.org/CVERecord?id=CVE-2026-118370"
+          ]
+        },
+        {
+          "id": "CVE-2026-115506",
+          "title": "Hitachi Energy RTU500 series CMU",
+          "severity": "high",
+          "vendor": "Hitachi Energy",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-115506",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115506"
+          ]
+        },
+        {
+          "id": "CVE-2026-117610",
+          "title": "Hitachi Energy RTU500 series CMU",
+          "severity": "high",
+          "vendor": "Hitachi Energy",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-117610",
+            "https://www.cve.org/CVERecord?id=CVE-2026-117610"
+          ]
+        },
+        {
+          "id": "CVE-2024-28757",
+          "title": "Siemens SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP",
+          "severity": "high",
+          "vendor": "Siemens",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-28757",
+            "https://www.cve.org/CVERecord?id=CVE-2024-28757"
+          ]
+        },
+        {
+          "id": "CVE-2024-50602",
+          "title": "An issue was discovered in libexpat before 2.6.4. There is a crash within the XML_ResumeParser function because XML_Stop",
+          "severity": "medium",
+          "vendor": null,
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2024-50602",
+            "https://www.cve.org/CVERecord?id=CVE-2024-50602"
+          ]
+        },
+        {
+          "id": "CVE-2023-52426",
+          "title": "libexpat through 2.5.0 allows recursive XML Entity Expansion if XML_DTD is undefined at compile time.",
+          "severity": "medium",
+          "vendor": null,
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2023-52426",
+            "https://www.cve.org/CVERecord?id=CVE-2023-52426"
+          ]
+        },
+        {
+          "id": "CVE-2025-66382",
+          "title": "Siemens SINEC OS",
+          "severity": "low",
+          "vendor": "Siemens",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2025-66382",
+            "https://www.cve.org/CVERecord?id=CVE-2025-66382"
+          ]
+        },
+        {
+          "id": "CVE-2026-41080",
+          "title": "Hitachi Energy RTU500 series CMU",
+          "severity": "low",
+          "vendor": "Hitachi Energy",
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-41080",
+            "https://www.cve.org/CVERecord?id=CVE-2026-41080"
           ]
         }
       ]

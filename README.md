@@ -11,9 +11,9 @@ Firmpath.
 |---|---:|---:|---:|---|
 | [Flipper Zero](https://app.firmpath.dev/reports/flipper-zero) | 31 | **74** | 43 | [data](reports/flipper-zero.json) |
 | [MeshCore](https://app.firmpath.dev/reports/meshcore) | 59 | **101** | 42 | [data](reports/meshcore.json) |
-| [SlimeVR Tracker](https://app.firmpath.dev/reports/slimevr) | 66 | **107** | 41 | [data](reports/slimevr.json) |
 | [FluidNC](https://app.firmpath.dev/reports/fluidnc) | 33 | **73** | 40 | [data](reports/fluidnc.json) |
 | [OpenBeken](https://app.firmpath.dev/reports/openbeken) | 32 | **72** | 40 | [data](reports/openbeken.json) |
+| [SlimeVR Tracker](https://app.firmpath.dev/reports/slimevr) | 64 | **104** | 40 | [data](reports/slimevr.json) |
 | [WLED](https://app.firmpath.dev/reports/wled) | 27 | **67** | 40 | [data](reports/wled.json) |
 | [ESPHome](https://app.firmpath.dev/reports/esphome) | 17 | **56** | 39 | [data](reports/esphome.json) |
 | [ESPEasy](https://app.firmpath.dev/reports/espeasy) | 17 | **53** | 36 | [data](reports/espeasy.json) |
