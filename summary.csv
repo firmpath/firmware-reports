@@ -1,14 +1,14 @@
 slug,project,repository,nvd_scanner,firmpath,missed_by_nvd_scanners,not_checked_against_nvd,packages_to_upgrade,packages_to_look_at,components
+esphome,ESPHome,https://github.com/esphome/esphome,17,60,43,0,6,9,99
 flipper-zero,Flipper Zero,https://github.com/flipperdevices/flipperzero-firmware,31,74,43,0,3,1,11
 meshcore,MeshCore,https://github.com/meshcore-dev/MeshCore,59,101,42,0,8,6,82
 fluidnc,FluidNC,https://github.com/bdring/FluidNC,33,73,40,0,4,4,38
 openbeken,OpenBeken,https://github.com/openshwprojects/OpenBK7231T_App,32,72,40,0,4,3,47
 slimevr,SlimeVR Tracker,https://github.com/SlimeVR/SlimeVR-Tracker-ESP,64,104,40,0,8,6,46
 wled,WLED,https://github.com/wled/WLED,27,67,40,0,4,7,45
-esphome,ESPHome,https://github.com/esphome/esphome,17,56,39,0,5,9,99
+openevse,OpenEVSE,https://github.com/OpenEVSE/openevse_esp32_firmware,35,73,38,0,7,7,52
 espeasy,ESPEasy,https://github.com/letscontrolit/ESPEasy,17,53,36,0,4,3,33
-openevse,OpenEVSE,https://github.com/OpenEVSE/openevse_esp32_firmware,35,71,36,0,6,7,52
-micropython,MicroPython,https://github.com/micropython/micropython,4,43,35,4,3,4,39
+micropython,MicroPython,https://github.com/micropython/micropython,4,46,35,7,3,4,39
 tasmota,Tasmota,https://github.com/arendst/Tasmota,17,52,35,0,3,3,24
 opendtu,OpenDTU,https://github.com/tbnobody/OpenDTU,56,85,29,0,7,8,37
 openshock,OpenShock,https://github.com/OpenShock/Firmware,56,85,29,0,7,8,31

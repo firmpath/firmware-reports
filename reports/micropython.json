@@ -10,10 +10,10 @@
     "look": 4,
     "clear": 2,
     "unwatched": 30,
-    "vulnerabilities": 43,
+    "vulnerabilities": 46,
     "nvd_would_report": 4,
     "missed_by_nvd_scanners": 35,
-    "not_checked_against_nvd": 4
+    "not_checked_against_nvd": 7
   },
   "components": 39,
   "fix": [
@@ -457,6 +457,79 @@
       ]
     },
     {
+      "name": "lwip",
+      "version": "2.2.1",
+      "action": "Listed for this exact version. Open the CVEs to find the fix.",
+      "vulns": [
+        {
+          "id": "CVE-2026-112062",
+          "title": "lwIP 2.2.0 - 2.2.1 Stack Out-of-Bounds Write via mDNS Search Response Handler",
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-112062"
+          ]
+        },
+        {
+          "id": "CVE-2026-119053",
+          "title": "lwIP 2.0.0 through 2.2.1 SNMP Agent Out-of-Bounds Read via snmp_pbuf_stream_writeto()",
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-119053"
+          ]
+        },
+        {
+          "id": "CVE-2026-147165",
+          "title": null,
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-147165"
+          ]
+        },
+        {
+          "id": "CVE-2026-147166",
+          "title": null,
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-147166"
+          ]
+        },
+        {
+          "id": "CVE-2026-148995",
+          "title": null,
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-148995"
+          ]
+        },
+        {
+          "id": "CVE-2026-8836",
+          "title": "lwIP snmpv3 USM snmp_msg.c snmp_parse_inbound_frame stack-based overflow",
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-8836"
+          ]
+        }
+      ]
+    },
+    {
       "name": "btstack",
       "version": "1.5.6.2",
       "action": "Upgrade to 1.8.1 or later",
@@ -506,46 +579,6 @@
           "nvd_scanner": null,
           "links": [
             "https://osv.dev/vulnerability/CVE-2026-146757"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "lwip",
-      "version": "2.2.1",
-      "action": "Listed for this exact version. Open the CVEs to find the fix.",
-      "vulns": [
-        {
-          "id": "CVE-2026-112062",
-          "title": "lwIP 2.2.0 - 2.2.1 Stack Out-of-Bounds Write via mDNS Search Response Handler",
-          "severity": null,
-          "vendor": "OSV",
-          "exploited": false,
-          "nvd_scanner": null,
-          "links": [
-            "https://osv.dev/vulnerability/CVE-2026-112062"
-          ]
-        },
-        {
-          "id": "CVE-2026-119053",
-          "title": "lwIP 2.0.0 through 2.2.1 SNMP Agent Out-of-Bounds Read via snmp_pbuf_stream_writeto()",
-          "severity": null,
-          "vendor": "OSV",
-          "exploited": false,
-          "nvd_scanner": null,
-          "links": [
-            "https://osv.dev/vulnerability/CVE-2026-119053"
-          ]
-        },
-        {
-          "id": "CVE-2026-8836",
-          "title": "lwIP snmpv3 USM snmp_msg.c snmp_parse_inbound_frame stack-based overflow",
-          "severity": null,
-          "vendor": "OSV",
-          "exploited": false,
-          "nvd_scanner": null,
-          "links": [
-            "https://osv.dev/vulnerability/CVE-2026-8836"
           ]
         }
       ]

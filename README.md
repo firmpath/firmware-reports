@@ -9,16 +9,16 @@ Firmpath.
 
 | Project | NVD scanner | Firmpath | Not reported by NVD scanners | |
 |---|---:|---:|---:|---|
+| [ESPHome](https://app.firmpath.dev/reports/esphome) | 17 | **60** | 43 | [data](reports/esphome.json) |
 | [Flipper Zero](https://app.firmpath.dev/reports/flipper-zero) | 31 | **74** | 43 | [data](reports/flipper-zero.json) |
 | [MeshCore](https://app.firmpath.dev/reports/meshcore) | 59 | **101** | 42 | [data](reports/meshcore.json) |
 | [FluidNC](https://app.firmpath.dev/reports/fluidnc) | 33 | **73** | 40 | [data](reports/fluidnc.json) |
 | [OpenBeken](https://app.firmpath.dev/reports/openbeken) | 32 | **72** | 40 | [data](reports/openbeken.json) |
 | [SlimeVR Tracker](https://app.firmpath.dev/reports/slimevr) | 64 | **104** | 40 | [data](reports/slimevr.json) |
 | [WLED](https://app.firmpath.dev/reports/wled) | 27 | **67** | 40 | [data](reports/wled.json) |
-| [ESPHome](https://app.firmpath.dev/reports/esphome) | 17 | **56** | 39 | [data](reports/esphome.json) |
+| [OpenEVSE](https://app.firmpath.dev/reports/openevse) | 35 | **73** | 38 | [data](reports/openevse.json) |
 | [ESPEasy](https://app.firmpath.dev/reports/espeasy) | 17 | **53** | 36 | [data](reports/espeasy.json) |
-| [OpenEVSE](https://app.firmpath.dev/reports/openevse) | 35 | **71** | 36 | [data](reports/openevse.json) |
-| [MicroPython](https://app.firmpath.dev/reports/micropython) | 4 | **43** | 35 | [data](reports/micropython.json) |
+| [MicroPython](https://app.firmpath.dev/reports/micropython) | 4 | **46** | 35 | [data](reports/micropython.json) |
 | [Tasmota](https://app.firmpath.dev/reports/tasmota) | 17 | **52** | 35 | [data](reports/tasmota.json) |
 | [OpenDTU](https://app.firmpath.dev/reports/opendtu) | 56 | **85** | 29 | [data](reports/opendtu.json) |
 | [OpenShock](https://app.firmpath.dev/reports/openshock) | 56 | **85** | 29 | [data](reports/openshock.json) |

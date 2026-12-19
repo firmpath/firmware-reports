@@ -6,13 +6,13 @@
     "filename": "oss-esphome__esphome.cdx.json"
   },
   "summary": {
-    "fix": 5,
+    "fix": 6,
     "look": 9,
     "clear": 8,
-    "unwatched": 77,
-    "vulnerabilities": 56,
+    "unwatched": 76,
+    "vulnerabilities": 60,
     "nvd_would_report": 17,
-    "missed_by_nvd_scanners": 39,
+    "missed_by_nvd_scanners": 43,
     "not_checked_against_nvd": 0
   },
   "components": 99,
@@ -603,6 +603,57 @@
           "links": [
             "https://nvd.nist.gov/vuln/detail/CVE-2025-53470",
             "https://www.cve.org/CVERecord?id=CVE-2025-53470"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lvgl",
+      "version": "9.5.0",
+      "action": "Upgrade to 9.6.1 or later",
+      "vulns": [
+        {
+          "id": "cdd19b50c8b8",
+          "title": "Heap buffer overflow when loading indexed .bin images with LV_BIN_DECODER_RAM_LOAD",
+          "severity": "medium",
+          "vendor": "lvgl",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/lvgl/lvgl/security/advisories/GHSA-7v3h-5xf7-w737"
+          ]
+        },
+        {
+          "id": "8843bdcdfbde",
+          "title": "Out-of-bounds reads and unbounded allocations in the binary font loader with crafted font files",
+          "severity": "medium",
+          "vendor": "lvgl",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/lvgl/lvgl/security/advisories/GHSA-ppfh-jjp4-qwpr"
+          ]
+        },
+        {
+          "id": "ca38dc7befc6",
+          "title": "Heap buffer overflow in the GIF decoder via out-of-range LZW minimum code size",
+          "severity": "medium",
+          "vendor": "lvgl",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/lvgl/lvgl/security/advisories/GHSA-727h-pcmp-4wh2"
+          ]
+        },
+        {
+          "id": "ebb9fd23a137",
+          "title": "Out-of-bounds read in lv_fs_read_cached() for memory-mapped (MEMFS) files",
+          "severity": "low",
+          "vendor": "lvgl",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/lvgl/lvgl/security/advisories/GHSA-j4m6-rm4m-6j95"
           ]
         }
       ]
@@ -1667,15 +1718,6 @@
       "nvd": {
         "by": "name",
         "checked_at": "2026-12-14T08:01:37.597Z",
-        "records": 0
-      }
-    },
-    {
-      "name": "lvgl",
-      "version": "9.5.0",
-      "nvd": {
-        "by": "name",
-        "checked_at": "2026-12-13T21:22:48.417Z",
         "records": 0
       }
     },
