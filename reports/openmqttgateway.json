@@ -2349,7 +2349,7 @@
       "version": "2.9.5",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-13T21:22:48.417Z",
+        "checked_at": "2026-12-21T08:07:15.895Z",
         "records": 0
       }
     },
@@ -2358,7 +2358,7 @@
       "version": "0.3.1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-13T21:22:48.417Z",
+        "checked_at": "2026-12-21T08:07:15.895Z",
         "records": 0
       }
     },
@@ -2367,7 +2367,7 @@
       "version": "1ac24f4",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-13T21:22:48.417Z",
+        "checked_at": "2026-12-21T08:07:15.895Z",
         "records": 6
       }
     }

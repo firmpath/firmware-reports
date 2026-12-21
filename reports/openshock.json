@@ -143,30 +143,6 @@
           ]
         },
         {
-          "id": "CVE-2026-115488",
-          "title": "TLS 1.2 renegotiation can disclose memory during output buffer resize",
-          "severity": "high",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-resize-heartbleed/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-115488"
-          ]
-        },
-        {
-          "id": "CVE-2026-115489",
-          "title": "Non-null-terminated output from mbedtls_x509_dn_gets()",
-          "severity": "high",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-mbedtls_x509_dn_gets-empty-sequence/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-115489"
-          ]
-        },
-        {
           "id": "CVE-2026-90475",
           "title": "CRL append allocation failure can invalidate trusted revocation state",
           "severity": "high",
@@ -299,6 +275,30 @@
           ]
         },
         {
+          "id": "CVE-2026-115489",
+          "title": "Non-null-terminated output from mbedtls_x509_dn_gets()",
+          "severity": "high",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-mbedtls_x509_dn_gets-empty-sequence/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115489"
+          ]
+        },
+        {
+          "id": "CVE-2026-115488",
+          "title": "TLS 1.2 renegotiation can disclose memory during output buffer resize",
+          "severity": "high",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-resize-heartbleed/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115488"
+          ]
+        },
+        {
           "id": "CVE-2023-41097",
           "title": "Due to a padding oracle, attackers with access to precise time measurement may be able to learn confidential information protected by AES-CBC or RSA OAEP without requiring key information",
           "severity": "medium",
@@ -359,18 +359,6 @@
           ]
         },
         {
-          "id": "CVE-2026-115493",
-          "title": "Spectre-PHT bypass of hardware AES and GCM",
-          "severity": "medium",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-spectre-aes-gcm/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-115493"
-          ]
-        },
-        {
           "id": "CVE-2026-93845",
           "title": "Secret-dependent branches in p256-m P-256 arithmetic",
           "severity": "medium",
@@ -380,30 +368,6 @@
           "links": [
             "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-p256m-secret-dependent-borrow-branches/",
             "https://www.cve.org/CVERecord?id=CVE-2026-93845"
-          ]
-        },
-        {
-          "id": "CVE-2026-116462",
-          "title": "Strict name matching in certificate revocation may cause revoked certificates to be accepted",
-          "severity": "medium",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-crl-name-matching/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-116462"
-          ]
-        },
-        {
-          "id": "CVE-2026-115492",
-          "title": "AES timing side channel through flash reads to ROM table",
-          "severity": "medium",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-aes-rom-tables/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-115492"
           ]
         },
         {
@@ -596,6 +560,42 @@
           "links": [
             "https://nvd.nist.gov/vuln/detail/CVE-2026-34872",
             "https://www.cve.org/CVERecord?id=CVE-2026-34872"
+          ]
+        },
+        {
+          "id": "CVE-2026-115492",
+          "title": "AES timing side channel through flash reads to ROM table",
+          "severity": "medium",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-aes-rom-tables/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115492"
+          ]
+        },
+        {
+          "id": "CVE-2026-115493",
+          "title": "Spectre-PHT bypass of hardware AES and GCM",
+          "severity": "medium",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-spectre-aes-gcm/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115493"
+          ]
+        },
+        {
+          "id": "CVE-2026-116462",
+          "title": "Strict name matching in certificate revocation may cause revoked certificates to be accepted",
+          "severity": "medium",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-crl-name-matching/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-116462"
           ]
         },
         {

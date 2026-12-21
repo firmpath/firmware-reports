@@ -143,42 +143,6 @@
           ]
         },
         {
-          "id": "CVE-2026-115490",
-          "title": "TLS client completes a TLS 1.3 handshake without secret keying material",
-          "severity": "high",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-tls-version-confusion/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-115490"
-          ]
-        },
-        {
-          "id": "CVE-2026-115488",
-          "title": "TLS 1.2 renegotiation can disclose memory during output buffer resize",
-          "severity": "high",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-resize-heartbleed/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-115488"
-          ]
-        },
-        {
-          "id": "CVE-2026-115489",
-          "title": "Non-null-terminated output from mbedtls_x509_dn_gets()",
-          "severity": "high",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-mbedtls_x509_dn_gets-empty-sequence/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-115489"
-          ]
-        },
-        {
           "id": "CVE-2026-90469",
           "title": "ECJPAKE serialization can write beyond undersized output buffers",
           "severity": "high",
@@ -203,18 +167,6 @@
           ]
         },
         {
-          "id": "CVE-2026-116375",
-          "title": "TLS 1.3 HRR can bypass SNI-based client authentication",
-          "severity": "high",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-tls-1-3-hrr-can-bypass-sni/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-116375"
-          ]
-        },
-        {
           "id": "CVE-2026-93776",
           "title": "Client-authentication bypass through cross-SNI session resumption",
           "severity": "high",
@@ -224,6 +176,54 @@
           "links": [
             "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-sni-session-resumption-authentication-bypass/",
             "https://www.cve.org/CVERecord?id=CVE-2026-93776"
+          ]
+        },
+        {
+          "id": "CVE-2026-115489",
+          "title": "Non-null-terminated output from mbedtls_x509_dn_gets()",
+          "severity": "high",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-mbedtls_x509_dn_gets-empty-sequence/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115489"
+          ]
+        },
+        {
+          "id": "CVE-2026-115490",
+          "title": "TLS client completes a TLS 1.3 handshake without secret keying material",
+          "severity": "high",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-tls-version-confusion/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115490"
+          ]
+        },
+        {
+          "id": "CVE-2026-115488",
+          "title": "TLS 1.2 renegotiation can disclose memory during output buffer resize",
+          "severity": "high",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-resize-heartbleed/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115488"
+          ]
+        },
+        {
+          "id": "CVE-2026-116375",
+          "title": "TLS 1.3 HRR can bypass SNI-based client authentication",
+          "severity": "high",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-tls-1-3-hrr-can-bypass-sni/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-116375"
           ]
         },
         {
@@ -263,18 +263,6 @@
           ]
         },
         {
-          "id": "CVE-2026-115493",
-          "title": "Spectre-PHT bypass of hardware AES and GCM",
-          "severity": "medium",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-spectre-aes-gcm/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-115493"
-          ]
-        },
-        {
           "id": "CVE-2026-93845",
           "title": "Secret-dependent branches in p256-m P-256 arithmetic",
           "severity": "medium",
@@ -284,30 +272,6 @@
           "links": [
             "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-p256m-secret-dependent-borrow-branches/",
             "https://www.cve.org/CVERecord?id=CVE-2026-93845"
-          ]
-        },
-        {
-          "id": "CVE-2026-116462",
-          "title": "Strict name matching in certificate revocation may cause revoked certificates to be accepted",
-          "severity": "medium",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-crl-name-matching/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-116462"
-          ]
-        },
-        {
-          "id": "CVE-2026-115492",
-          "title": "AES timing side channel through flash reads to ROM table",
-          "severity": "medium",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-aes-rom-tables/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-115492"
           ]
         },
         {
@@ -335,6 +299,42 @@
           ]
         },
         {
+          "id": "CVE-2026-115492",
+          "title": "AES timing side channel through flash reads to ROM table",
+          "severity": "medium",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-aes-rom-tables/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115492"
+          ]
+        },
+        {
+          "id": "CVE-2026-115493",
+          "title": "Spectre-PHT bypass of hardware AES and GCM",
+          "severity": "medium",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-spectre-aes-gcm/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115493"
+          ]
+        },
+        {
+          "id": "CVE-2026-116462",
+          "title": "Strict name matching in certificate revocation may cause revoked certificates to be accepted",
+          "severity": "medium",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-crl-name-matching/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-116462"
+          ]
+        },
+        {
           "id": "CVE-2026-93843",
           "title": "TLS 1.3 transform setup resource leak",
           "severity": "low",
@@ -356,18 +356,6 @@
           "links": [
             "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-tls12-server-accepts-disallowed-certificate-verify-algorithms/",
             "https://www.cve.org/CVERecord?id=CVE-2026-93777"
-          ]
-        },
-        {
-          "id": "CVE-2026-115491",
-          "title": "TLS 1.3 session ticket rejection resource leak",
-          "severity": "low",
-          "vendor": "mbedtls",
-          "exploited": false,
-          "nvd_scanner": false,
-          "links": [
-            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-tls13-session-ticket-memory-leak/",
-            "https://www.cve.org/CVERecord?id=CVE-2026-115491"
           ]
         },
         {
@@ -452,6 +440,18 @@
           "links": [
             "https://nvd.nist.gov/vuln/detail/CVE-2025-66442",
             "https://www.cve.org/CVERecord?id=CVE-2025-66442"
+          ]
+        },
+        {
+          "id": "CVE-2026-115491",
+          "title": "TLS 1.3 session ticket rejection resource leak",
+          "severity": "low",
+          "vendor": "mbedtls",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-tls13-session-ticket-memory-leak/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115491"
           ]
         }
       ]
@@ -1897,7 +1897,7 @@
       "version": "1.3.3~1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-13T21:22:48.417Z",
+        "checked_at": "2026-12-21T08:07:15.895Z",
         "records": 0
       }
     },
@@ -1906,7 +1906,7 @@
       "version": "v1.1.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-13T21:22:48.417Z",
+        "checked_at": "2026-12-21T08:07:15.895Z",
         "records": 0
       }
     },
@@ -1924,7 +1924,7 @@
       "version": "1.0.1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-13T21:22:48.417Z",
+        "checked_at": "2026-12-21T08:07:15.895Z",
         "records": 0
       }
     },
@@ -1933,7 +1933,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-13T21:22:48.417Z",
+        "checked_at": "2026-12-21T08:07:15.895Z",
         "records": 0
       }
     },
@@ -1942,7 +1942,7 @@
       "version": "1.0.1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-13T21:22:48.417Z",
+        "checked_at": "2026-12-21T08:07:15.895Z",
         "records": 0
       }
     },
@@ -1951,7 +1951,7 @@
       "version": "0.3.3",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-13T21:22:48.417Z",
+        "checked_at": "2026-12-21T08:07:15.895Z",
         "records": 0
       }
     }
