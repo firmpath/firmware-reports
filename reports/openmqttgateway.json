@@ -1800,7 +1800,7 @@
       "version": "fe873c9",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1809,7 +1809,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1818,7 +1818,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1827,7 +1827,7 @@
       "version": "1.0.3",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1836,7 +1836,7 @@
       "version": "1.1.4",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1845,7 +1845,7 @@
       "version": "968a684",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1854,7 +1854,7 @@
       "version": "6d1f14a",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1863,7 +1863,7 @@
       "version": "f4a1d27",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1872,7 +1872,7 @@
       "version": "6.18.5",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1890,7 +1890,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1899,7 +1899,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1908,7 +1908,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1917,8 +1917,8 @@
       "version": "2.4.5",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
-        "records": 1067
+        "checked_at": "2026-12-22T08:07:31.618Z",
+        "records": 1082
       }
     },
     {
@@ -1926,7 +1926,7 @@
       "version": "1.3.2",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1935,7 +1935,7 @@
       "version": "1.0.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1944,7 +1944,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1953,7 +1953,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1962,7 +1962,7 @@
       "version": "2.5.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1971,7 +1971,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1980,7 +1980,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1989,7 +1989,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -1998,7 +1998,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2007,7 +2007,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2016,7 +2016,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2025,7 +2025,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2034,7 +2034,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2043,7 +2043,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2052,7 +2052,7 @@
       "version": "3.1.2",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2061,7 +2061,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2070,7 +2070,7 @@
       "version": "2.2.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2079,7 +2079,7 @@
       "version": "f96fd6a",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2088,7 +2088,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2097,7 +2097,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2106,7 +2106,7 @@
       "version": "b9dd7a1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2115,7 +2115,7 @@
       "version": "8.0.1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2124,7 +2124,7 @@
       "version": "3.3.2",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 1
       }
     },
@@ -2133,8 +2133,8 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
-        "records": 775
+        "checked_at": "2026-12-22T08:07:31.618Z",
+        "records": 783
       }
     },
     {
@@ -2142,7 +2142,7 @@
       "version": "3.9.15",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2151,7 +2151,7 @@
       "version": "1.0.1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2160,7 +2160,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2169,7 +2169,7 @@
       "version": "arduinov3",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 0
       }
     },
@@ -2178,7 +2178,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-14T08:01:37.597Z",
+        "checked_at": "2026-12-22T08:07:31.618Z",
         "records": 9
       }
     },
