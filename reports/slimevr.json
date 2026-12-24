@@ -1862,7 +1862,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-15T08:28:56.136Z",
+        "checked_at": "2026-12-23T08:14:09.575Z",
         "records": 0
       }
     },
@@ -1871,7 +1871,7 @@
       "version": "0.2-255-g0dbb3f71c5f6",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-15T08:28:56.136Z",
+        "checked_at": "2026-12-23T08:14:09.575Z",
         "records": 1
       }
     },
