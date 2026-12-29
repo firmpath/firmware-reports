@@ -1471,7 +1471,7 @@
       "version": "0.0.2",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-21T08:07:15.895Z",
+        "checked_at": "2026-12-28T09:14:48.962Z",
         "records": 0
       }
     },
@@ -1480,7 +1480,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-21T08:07:15.895Z",
+        "checked_at": "2026-12-28T09:14:48.962Z",
         "records": 0
       }
     },
@@ -1498,7 +1498,7 @@
       "version": "1.4.7",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-21T08:07:15.895Z",
+        "checked_at": "2026-12-28T09:14:48.962Z",
         "records": 0
       }
     }
