@@ -10,9 +10,9 @@
     "look": 0,
     "clear": 0,
     "unwatched": 1,
-    "vulnerabilities": 33,
+    "vulnerabilities": 34,
     "nvd_would_report": 19,
-    "missed_by_nvd_scanners": 8,
+    "missed_by_nvd_scanners": 9,
     "not_checked_against_nvd": 6
   },
   "components": 4,
@@ -424,6 +424,17 @@
           "links": [
             "https://github.com/openthread/openthread/security/advisories/GHSA-pgq2-v29j-vr6j",
             "https://www.cve.org/CVERecord?id=CVE-2026-8369"
+          ]
+        },
+        {
+          "id": "9c2ae1f3f3de",
+          "title": "Nonce reuse and message loss after a dropped indirect frame (CSL)",
+          "severity": "medium",
+          "vendor": "openthread",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/openthread/openthread/security/advisories/GHSA-4xp5-vfjh-jh65"
           ]
         }
       ]

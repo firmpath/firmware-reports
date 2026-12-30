@@ -740,6 +740,17 @@
             "https://github.com/openthread/openthread/security/advisories/GHSA-cj89-m988-9wr8",
             "https://www.cve.org/CVERecord?id=CVE-2026-146831"
           ]
+        },
+        {
+          "id": "9c2ae1f3f3de",
+          "title": "Nonce reuse and message loss after a dropped indirect frame (CSL)",
+          "severity": "medium",
+          "vendor": "openthread",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/openthread/openthread/security/advisories/GHSA-4xp5-vfjh-jh65"
+          ]
         }
       ]
     },

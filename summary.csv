@@ -12,8 +12,8 @@ micropython,MicroPython,https://github.com/micropython/micropython,4,46,35,7,3,4
 tasmota,Tasmota,https://github.com/arendst/Tasmota,17,52,35,0,3,3,24
 opendtu,OpenDTU,https://github.com/tbnobody/OpenDTU,56,85,29,0,7,8,37
 openshock,OpenShock,https://github.com/OpenShock/Firmware,56,85,29,0,7,8,31
+ot-br-posix,OpenThread Border Router,https://github.com/openthread/ot-br-posix,19,34,9,6,3,0,4
 px4,PX4 Autopilot,https://github.com/PX4/PX4-Autopilot,2,13,9,2,2,4,27
-ot-br-posix,OpenThread Border Router,https://github.com/openthread/ot-br-posix,19,33,8,6,3,0,4
 openmqttgateway,OpenMQTTGateway,https://github.com/1technophile/OpenMQTTGateway,27,30,3,0,8,11,83
 pebbleos,PebbleOS,https://github.com/coredevices/PebbleOS,0,3,3,0,1,3,13
 crazyflie,Crazyflie,https://github.com/bitcraze/crazyflie-firmware,10,11,1,0,1,0,3

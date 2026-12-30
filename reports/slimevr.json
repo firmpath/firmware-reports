@@ -1481,6 +1481,28 @@
             "https://github.com/openthread/openthread/security/advisories/GHSA-cj89-m988-9wr8",
             "https://www.cve.org/CVERecord?id=CVE-2026-146831"
           ]
+        },
+        {
+          "id": "9c2ae1f3f3de",
+          "title": "Nonce reuse and message loss after a dropped indirect frame (CSL)",
+          "severity": "medium",
+          "vendor": "openthread",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/openthread/openthread/security/advisories/GHSA-4xp5-vfjh-jh65"
+          ]
+        },
+        {
+          "id": "adbb294a06d0",
+          "title": "Unauthenticated pre-cookie DTLS session retention (DoS) in SecureTransport",
+          "severity": "medium",
+          "vendor": "openthread",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/openthread/openthread/security/advisories/GHSA-p6r8-wr45-95c9"
+          ]
         }
       ]
     },
@@ -1646,7 +1668,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1664,7 +1686,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1673,7 +1695,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1682,7 +1704,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1691,7 +1713,7 @@
       "version": "v2.5.2-2-geeecc49ce8af",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1700,7 +1722,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1709,7 +1731,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1718,7 +1740,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1727,7 +1749,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1736,7 +1758,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1745,7 +1767,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1754,7 +1776,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1763,7 +1785,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1772,7 +1794,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1781,7 +1803,7 @@
       "version": "3.1.2",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1790,7 +1812,7 @@
       "version": "2.2.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1799,7 +1821,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1808,7 +1830,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1817,7 +1839,7 @@
       "version": "8.0.1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -1826,7 +1848,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 1
       }
     },
@@ -1835,8 +1857,8 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
-        "records": 783
+        "checked_at": "2026-12-30T08:02:37.534Z",
+        "records": 791
       }
     },
     {
@@ -1844,7 +1866,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 9
       }
     },
