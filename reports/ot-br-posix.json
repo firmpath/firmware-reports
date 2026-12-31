@@ -10,9 +10,9 @@
     "look": 0,
     "clear": 0,
     "unwatched": 1,
-    "vulnerabilities": 34,
+    "vulnerabilities": 35,
     "nvd_would_report": 19,
-    "missed_by_nvd_scanners": 9,
+    "missed_by_nvd_scanners": 10,
     "not_checked_against_nvd": 6
   },
   "components": 4,
@@ -265,91 +265,6 @@
       ]
     },
     {
-      "name": "cjson",
-      "version": "1.7.13..1.7.14",
-      "action": "Upgrade to 1.7.18 or later",
-      "vulns": [
-        {
-          "id": "CVE-2023-53154",
-          "title": "parse_string in cJSON before 1.7.18 has a heap-based buffer over-read via {\"1\":1, with no trailing newline if cJSON_Pars",
-          "severity": "low",
-          "vendor": null,
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2023-53154",
-            "https://www.cve.org/CVERecord?id=CVE-2023-53154"
-          ]
-        },
-        {
-          "id": "CVE-2025-57052",
-          "title": null,
-          "severity": null,
-          "vendor": "OSV",
-          "exploited": false,
-          "nvd_scanner": null,
-          "links": [
-            "https://osv.dev/vulnerability/CVE-2025-57052"
-          ]
-        },
-        {
-          "id": "CVE-2026-29036",
-          "title": "cJSON 1.7.19 Wrong-Key Modification via JSON Pointer Escape Decoding",
-          "severity": null,
-          "vendor": "OSV",
-          "exploited": false,
-          "nvd_scanner": null,
-          "links": [
-            "https://osv.dev/vulnerability/CVE-2026-29036"
-          ]
-        },
-        {
-          "id": "CVE-2026-67215",
-          "title": "cJSON JSON Patch copy/add Uncontrolled Recursion Stack Exhaustion",
-          "severity": null,
-          "vendor": "OSV",
-          "exploited": false,
-          "nvd_scanner": null,
-          "links": [
-            "https://osv.dev/vulnerability/CVE-2026-67215"
-          ]
-        },
-        {
-          "id": "CVE-2026-67216",
-          "title": "cJSON cJSON_Compare Exponential Complexity Denial of Service",
-          "severity": null,
-          "vendor": "OSV",
-          "exploited": false,
-          "nvd_scanner": null,
-          "links": [
-            "https://osv.dev/vulnerability/CVE-2026-67216"
-          ]
-        },
-        {
-          "id": "CVE-2026-67217",
-          "title": "cJSON JSON Patch Non-Atomic Application Destroys Data Before Validation",
-          "severity": null,
-          "vendor": "OSV",
-          "exploited": false,
-          "nvd_scanner": null,
-          "links": [
-            "https://osv.dev/vulnerability/CVE-2026-67217"
-          ]
-        },
-        {
-          "id": "CVE-2026-87933",
-          "title": "DaveGamble cJSON cJSON_Utils.c cJSONUtils_MergePatch use after free",
-          "severity": null,
-          "vendor": "OSV",
-          "exploited": false,
-          "nvd_scanner": null,
-          "links": [
-            "https://osv.dev/vulnerability/CVE-2026-87933"
-          ]
-        }
-      ]
-    },
-    {
       "name": "openthread",
       "version": "2026.09.0..2026.10.0",
       "action": "No fixed version given. Read the advisory.",
@@ -436,6 +351,102 @@
           "links": [
             "https://github.com/openthread/openthread/security/advisories/GHSA-4xp5-vfjh-jh65"
           ]
+        },
+        {
+          "id": "adbb294a06d0",
+          "title": "Unauthenticated pre-cookie DTLS session retention (DoS) in SecureTransport",
+          "severity": "medium",
+          "vendor": "openthread",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/openthread/openthread/security/advisories/GHSA-p6r8-wr45-95c9"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cjson",
+      "version": "1.7.13..1.7.14",
+      "action": "Upgrade to 1.7.18 or later",
+      "vulns": [
+        {
+          "id": "CVE-2023-53154",
+          "title": "parse_string in cJSON before 1.7.18 has a heap-based buffer over-read via {\"1\":1, with no trailing newline if cJSON_Pars",
+          "severity": "low",
+          "vendor": null,
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2023-53154",
+            "https://www.cve.org/CVERecord?id=CVE-2023-53154"
+          ]
+        },
+        {
+          "id": "CVE-2025-57052",
+          "title": null,
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2025-57052"
+          ]
+        },
+        {
+          "id": "CVE-2026-29036",
+          "title": "cJSON 1.7.19 Wrong-Key Modification via JSON Pointer Escape Decoding",
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-29036"
+          ]
+        },
+        {
+          "id": "CVE-2026-67215",
+          "title": "cJSON JSON Patch copy/add Uncontrolled Recursion Stack Exhaustion",
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-67215"
+          ]
+        },
+        {
+          "id": "CVE-2026-67216",
+          "title": "cJSON cJSON_Compare Exponential Complexity Denial of Service",
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-67216"
+          ]
+        },
+        {
+          "id": "CVE-2026-67217",
+          "title": "cJSON JSON Patch Non-Atomic Application Destroys Data Before Validation",
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-67217"
+          ]
+        },
+        {
+          "id": "CVE-2026-87933",
+          "title": "DaveGamble cJSON cJSON_Utils.c cJSONUtils_MergePatch use after free",
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-87933"
+          ]
         }
       ]
     }
@@ -447,7 +458,7 @@
       "version": "v2026.10.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     }

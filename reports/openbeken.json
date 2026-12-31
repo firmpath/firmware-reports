@@ -7,8 +7,8 @@
   },
   "summary": {
     "fix": 4,
-    "look": 3,
-    "clear": 4,
+    "look": 4,
+    "clear": 3,
     "unwatched": 36,
     "vulnerabilities": 72,
     "nvd_would_report": 32,
@@ -931,6 +931,24 @@
       ]
     },
     {
+      "name": "micro-ecc",
+      "version": "1.1",
+      "action": "Version numbers can't settle this. Have a look.",
+      "vulns": [
+        {
+          "id": "35fb4dc388e0",
+          "title": " Timing side-channel: secret scalar bit compiled to a branch in EccPoint_mult (GCC -O3, ARM Cortex-M)",
+          "severity": "medium",
+          "vendor": "micro-ecc",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/kmackay/micro-ecc/security/advisories/GHSA-h3qq-qc3f-55pf"
+          ]
+        }
+      ]
+    },
+    {
       "name": "openthread",
       "version": null,
       "action": "A vendor fork with no release version. Check the vendor's notes on these advisories.",
@@ -1266,7 +1284,7 @@
       "version": "07fd9e0e2da0aabaddab00be2a897589be235158",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1275,7 +1293,7 @@
       "version": "d9411f8808990d8e1dc3767f3aa548a7444e1c01",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 3
       }
     },
@@ -1284,7 +1302,7 @@
       "version": "3f1b4f4ce1798a7d062467160f64dea37020f9ee",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1293,7 +1311,7 @@
       "version": "e0efddc364037ed2b2cd79dae3e51f3e21a75177",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1302,7 +1320,7 @@
       "version": "1aa42baa4cbb0781c716f75da28b6371da81215c",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1311,7 +1329,7 @@
       "version": "67a4c26e81ab8b7703c3cf9e4a9178c6245ba277",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1320,7 +1338,7 @@
       "version": "8b859b21d57bc6b508dc13675c222c893aaec767",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1329,7 +1347,7 @@
       "version": "2.0..",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1338,7 +1356,7 @@
       "version": "84149f251efc120561bdefa17ce399f62eadb8be",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1347,7 +1365,7 @@
       "version": "46cd5bf6b352615ce4ba0c44ce8634855a233ebc",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1356,7 +1374,7 @@
       "version": "5d8d26b2cb68f4041a48cca6beae6eb69f34456a",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1365,7 +1383,7 @@
       "version": "ad3d02c713286a1da04e7025d0aa74f5214080dc",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1374,7 +1392,7 @@
       "version": "1e7a2048dc97d1bd37bd62fffc2d49c422ca214a",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1383,7 +1401,7 @@
       "version": "a6f72569d0fa195396440bb018d87a43595f334b",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1392,7 +1410,7 @@
       "version": "05bd1742cd07e6d91f1276ca87baae374e156798",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1401,7 +1419,7 @@
       "version": "db909ce9100e389f45c9ccfd155f755b8dd3a350",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1410,7 +1428,7 @@
       "version": "f917fe93389846f7762e1f40b2cf9593749ad760",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1419,7 +1437,7 @@
       "version": "3113bbb32f8378206f52d72406aa123a1368bfec",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1428,7 +1446,7 @@
       "version": "b35b75ce118dc25ecdf0d767f79a5f5dac5144cf",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1437,7 +1455,7 @@
       "version": "84deedb8e2014e6b5252f2b21055fa31eb3d4b90",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1446,7 +1464,7 @@
       "version": "0.2-255-g0dbb3f71c5f6",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 1
       }
     },

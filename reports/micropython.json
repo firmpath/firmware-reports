@@ -10,10 +10,10 @@
     "look": 4,
     "clear": 2,
     "unwatched": 30,
-    "vulnerabilities": 46,
+    "vulnerabilities": 48,
     "nvd_would_report": 4,
     "missed_by_nvd_scanners": 35,
-    "not_checked_against_nvd": 7
+    "not_checked_against_nvd": 9
   },
   "components": 39,
   "fix": [
@@ -457,6 +457,82 @@
       ]
     },
     {
+      "name": "btstack",
+      "version": "1.5.6.2",
+      "action": "Upgrade to 1.8.1 or later",
+      "vulns": [
+        {
+          "id": "CVE-2026-28527",
+          "title": "BlueKitchen BTstack versions prior to 1.8.1 contain an out-of-bounds read vulnerability in the AVRCP Controller GET_PLAY",
+          "severity": "low",
+          "vendor": null,
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-28527",
+            "https://www.cve.org/CVERecord?id=CVE-2026-28527"
+          ]
+        },
+        {
+          "id": "CVE-2026-28528",
+          "title": "BlueKitchen BTstack versions prior to 1.8.1 contain an out-of-bounds read vulnerability in the AVRCP Browsing Target GET",
+          "severity": "low",
+          "vendor": null,
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-28528",
+            "https://www.cve.org/CVERecord?id=CVE-2026-28528"
+          ]
+        },
+        {
+          "id": "CVE-2026-28526",
+          "title": "BlueKitchen BTstack versions prior to 1.8.1 contain an out-of-bounds read vulnerability in the AVRCP Controller LIST_PLA",
+          "severity": "low",
+          "vendor": null,
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-28526",
+            "https://www.cve.org/CVERecord?id=CVE-2026-28526"
+          ]
+        },
+        {
+          "id": "CVE-2026-146757",
+          "title": "BlueKitchen BTstack through 1.8.3 Heap Overflow via AVRCP GET_ELEMENT_ATTRIBUTES Parser",
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-146757"
+          ]
+        },
+        {
+          "id": "CVE-2026-162575",
+          "title": "BlueKitchen BTstack before 1.8.3 Out-of-Bounds Write via Mesh Segment Reassembly",
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-162575"
+          ]
+        },
+        {
+          "id": "CVE-2026-162576",
+          "title": "BlueKitchen BTstack before 1.8.3 Out-of-Bounds Write via SDP Integer Underflow",
+          "severity": null,
+          "vendor": "OSV",
+          "exploited": false,
+          "nvd_scanner": null,
+          "links": [
+            "https://osv.dev/vulnerability/CVE-2026-162576"
+          ]
+        }
+      ]
+    },
+    {
       "name": "lwip",
       "version": "2.2.1",
       "action": "Listed for this exact version. Open the CVEs to find the fix.",
@@ -525,60 +601,6 @@
           "nvd_scanner": null,
           "links": [
             "https://osv.dev/vulnerability/CVE-2026-8836"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "btstack",
-      "version": "1.5.6.2",
-      "action": "Upgrade to 1.8.1 or later",
-      "vulns": [
-        {
-          "id": "CVE-2026-28527",
-          "title": "BlueKitchen BTstack versions prior to 1.8.1 contain an out-of-bounds read vulnerability in the AVRCP Controller GET_PLAY",
-          "severity": "low",
-          "vendor": null,
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-28527",
-            "https://www.cve.org/CVERecord?id=CVE-2026-28527"
-          ]
-        },
-        {
-          "id": "CVE-2026-28528",
-          "title": "BlueKitchen BTstack versions prior to 1.8.1 contain an out-of-bounds read vulnerability in the AVRCP Browsing Target GET",
-          "severity": "low",
-          "vendor": null,
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-28528",
-            "https://www.cve.org/CVERecord?id=CVE-2026-28528"
-          ]
-        },
-        {
-          "id": "CVE-2026-28526",
-          "title": "BlueKitchen BTstack versions prior to 1.8.1 contain an out-of-bounds read vulnerability in the AVRCP Controller LIST_PLA",
-          "severity": "low",
-          "vendor": null,
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-28526",
-            "https://www.cve.org/CVERecord?id=CVE-2026-28526"
-          ]
-        },
-        {
-          "id": "CVE-2026-146757",
-          "title": "BlueKitchen BTstack through 1.8.3 Heap Overflow via AVRCP GET_ELEMENT_ATTRIBUTES Parser",
-          "severity": null,
-          "vendor": "OSV",
-          "exploited": false,
-          "nvd_scanner": null,
-          "links": [
-            "https://osv.dev/vulnerability/CVE-2026-146757"
           ]
         }
       ]
@@ -1025,7 +1047,7 @@
       "version": "1.29.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1034,7 +1056,7 @@
       "version": "1.3.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1043,7 +1065,7 @@
       "version": "760f4772bd4b37abe08062d7229de91e9a23a54f",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1052,7 +1074,7 @@
       "version": "3c43b49a7e001836d63b60daa19d2616396e014a",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1070,7 +1092,7 @@
       "version": "a298e8a3cad2df737de020bbeac4ee2147d189ca",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1079,7 +1101,7 @@
       "version": "2023.10.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1088,7 +1110,7 @@
       "version": "2.3.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1097,7 +1119,7 @@
       "version": "5da80102ec10b8a3e1676aed02073f7f9dcae3f5",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1106,7 +1128,7 @@
       "version": "ae90b884dd16959230c33e5368d18a09bee0df72",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },

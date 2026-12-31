@@ -351,6 +351,18 @@
             "https://nvd.nist.gov/vuln/detail/CVE-2026-119086",
             "https://www.cve.org/CVERecord?id=CVE-2026-119086"
           ]
+        },
+        {
+          "id": "CVE-2026-151871",
+          "title": "Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
+          "severity": "medium",
+          "vendor": "freertos",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-151871",
+            "https://www.cve.org/CVERecord?id=CVE-2026-151871"
+          ]
         }
       ]
     },
@@ -609,7 +621,7 @@
       "version": "1.24.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -627,7 +639,7 @@
       "version": "fd47756358e16b4f791bf8a4de08acdcbee84db5",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -636,7 +648,7 @@
       "version": "2cb62b35aaf461e730860cb7ecc31c51b9848d78",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -645,7 +657,7 @@
       "version": "1.8.0..",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },

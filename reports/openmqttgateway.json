@@ -10,9 +10,9 @@
     "look": 11,
     "clear": 0,
     "unwatched": 64,
-    "vulnerabilities": 30,
+    "vulnerabilities": 31,
     "nvd_would_report": 27,
-    "missed_by_nvd_scanners": 3,
+    "missed_by_nvd_scanners": 4,
     "not_checked_against_nvd": 0
   },
   "components": 83,
@@ -364,6 +364,36 @@
       ]
     },
     {
+      "name": "micro-ecc",
+      "version": "1.0",
+      "action": "No fixed version given. Read the advisory.",
+      "vulns": [
+        {
+          "id": "CVE-2020-27209",
+          "title": "The ECDSA operation of the micro-ecc library 1.0 is vulnerable to simple power analysis attacks which allows an adversar",
+          "severity": "high",
+          "vendor": null,
+          "exploited": false,
+          "nvd_scanner": true,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2020-27209",
+            "https://www.cve.org/CVERecord?id=CVE-2020-27209"
+          ]
+        },
+        {
+          "id": "35fb4dc388e0",
+          "title": " Timing side-channel: secret scalar bit compiled to a branch in EccPoint_mult (GCC -O3, ARM Cortex-M)",
+          "severity": "medium",
+          "vendor": "micro-ecc",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/kmackay/micro-ecc/security/advisories/GHSA-h3qq-qc3f-55pf"
+          ]
+        }
+      ]
+    },
+    {
       "name": "protobuf-c",
       "version": "1.4.0",
       "action": "Upgrade to 1.4.1 or later",
@@ -409,25 +439,6 @@
           "links": [
             "https://nvd.nist.gov/vuln/detail/CVE-2026-129490",
             "https://www.cve.org/CVERecord?id=CVE-2026-129490"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "micro-ecc",
-      "version": "1.0",
-      "action": "No fixed version given. Read the advisory.",
-      "vulns": [
-        {
-          "id": "CVE-2020-27209",
-          "title": "The ECDSA operation of the micro-ecc library 1.0 is vulnerable to simple power analysis attacks which allows an adversar",
-          "severity": "high",
-          "vendor": null,
-          "exploited": false,
-          "nvd_scanner": true,
-          "links": [
-            "https://nvd.nist.gov/vuln/detail/CVE-2020-27209",
-            "https://www.cve.org/CVERecord?id=CVE-2020-27209"
           ]
         }
       ]
@@ -2209,7 +2220,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -2227,7 +2238,7 @@
       "version": "8eb980e",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -2236,7 +2247,7 @@
       "version": "2.5.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -2245,7 +2256,7 @@
       "version": "0.2.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -2254,7 +2265,7 @@
       "version": "GPIO-fix",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 8
       }
     },
@@ -2263,7 +2274,7 @@
       "version": "1.1.1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -2272,7 +2283,7 @@
       "version": "98537e9",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -2281,7 +2292,7 @@
       "version": "2e915ea",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -2290,7 +2301,7 @@
       "version": "0.6.2",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -2299,7 +2310,7 @@
       "version": "efac46b",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -2308,7 +2319,7 @@
       "version": "3.0.2",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -2317,7 +2328,7 @@
       "version": "0.3.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -2326,7 +2337,7 @@
       "version": "2.0.4",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -2335,7 +2346,7 @@
       "version": "671ef7e",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -2344,7 +2355,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 1
       }
     },
@@ -2353,7 +2364,7 @@
       "version": "9c0c2b9",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 1
       }
     },

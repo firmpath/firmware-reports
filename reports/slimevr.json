@@ -7,8 +7,8 @@
   },
   "summary": {
     "fix": 8,
-    "look": 6,
-    "clear": 4,
+    "look": 7,
+    "clear": 3,
     "unwatched": 28,
     "vulnerabilities": 104,
     "nvd_would_report": 64,
@@ -1323,6 +1323,24 @@
   ],
   "look": [
     {
+      "name": "micro-ecc",
+      "version": "1.1",
+      "action": "Version numbers can't settle this. Have a look.",
+      "vulns": [
+        {
+          "id": "35fb4dc388e0",
+          "title": " Timing side-channel: secret scalar bit compiled to a branch in EccPoint_mult (GCC -O3, ARM Cortex-M)",
+          "severity": "medium",
+          "vendor": "micro-ecc",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/kmackay/micro-ecc/security/advisories/GHSA-h3qq-qc3f-55pf"
+          ]
+        }
+      ]
+    },
+    {
       "name": "openthread",
       "version": null,
       "action": "A vendor fork with no release version. Check the vendor's notes on these advisories.",
@@ -1884,7 +1902,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1893,7 +1911,7 @@
       "version": "0.2-255-g0dbb3f71c5f6",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 1
       }
     },

@@ -751,6 +751,17 @@
           "links": [
             "https://github.com/openthread/openthread/security/advisories/GHSA-4xp5-vfjh-jh65"
           ]
+        },
+        {
+          "id": "adbb294a06d0",
+          "title": "Unauthenticated pre-cookie DTLS session retention (DoS) in SecureTransport",
+          "severity": "medium",
+          "vendor": "openthread",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/openthread/openthread/security/advisories/GHSA-p6r8-wr45-95c9"
+          ]
         }
       ]
     },
@@ -799,7 +810,7 @@
       "version": "v2.5.2-2-geeecc49ce8af",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -808,7 +819,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -817,7 +828,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -826,7 +837,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -835,7 +846,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -844,7 +855,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -853,7 +864,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -862,7 +873,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -871,7 +882,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -880,7 +891,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
@@ -889,7 +900,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-22T08:07:31.618Z",
+        "checked_at": "2026-12-30T08:02:37.534Z",
         "records": 0
       }
     },
