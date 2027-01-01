@@ -7,8 +7,8 @@
   },
   "summary": {
     "fix": 6,
-    "look": 9,
-    "clear": 8,
+    "look": 10,
+    "clear": 7,
     "unwatched": 76,
     "vulnerabilities": 60,
     "nvd_would_report": 17,
@@ -898,6 +898,24 @@
       ]
     },
     {
+      "name": "micro-ecc",
+      "version": "1.1",
+      "action": "Version numbers can't settle this. Have a look.",
+      "vulns": [
+        {
+          "id": "35fb4dc388e0",
+          "title": " Timing side-channel: secret scalar bit compiled to a branch in EccPoint_mult (GCC -O3, ARM Cortex-M)",
+          "severity": "medium",
+          "vendor": "micro-ecc",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/kmackay/micro-ecc/security/advisories/GHSA-h3qq-qc3f-55pf"
+          ]
+        }
+      ]
+    },
+    {
       "name": "asynctcp",
       "version": "3.4.91",
       "action": "Move to a supported release: 3.4 is out of support",
@@ -1206,6 +1224,18 @@
           "links": [
             "https://nvd.nist.gov/vuln/detail/CVE-2026-119086",
             "https://www.cve.org/CVERecord?id=CVE-2026-119086"
+          ]
+        },
+        {
+          "id": "CVE-2026-151871",
+          "title": "Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
+          "severity": "medium",
+          "vendor": "freertos",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-151871",
+            "https://www.cve.org/CVERecord?id=CVE-2026-151871"
           ]
         }
       ]
@@ -1748,7 +1778,7 @@
       "version": "1.4.1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1757,7 +1787,7 @@
       "version": "0.2.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1766,7 +1796,7 @@
       "version": "0.4.1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1775,7 +1805,7 @@
       "version": "0.2.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1784,7 +1814,7 @@
       "version": "1.1.9..",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1793,7 +1823,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1802,8 +1832,8 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
-        "records": 149
+        "checked_at": "2026-12-31T08:00:16.355Z",
+        "records": 151
       }
     },
     {
@@ -1820,7 +1850,7 @@
       "version": "2.8.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1829,7 +1859,7 @@
       "version": "0.1.30",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1838,7 +1868,7 @@
       "version": "2.3.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1847,7 +1877,7 @@
       "version": "1.1.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1856,7 +1886,7 @@
       "version": "3.5",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1865,7 +1895,7 @@
       "version": "1.7.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1874,7 +1904,7 @@
       "version": "1.0.1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1883,7 +1913,7 @@
       "version": "2.3.1",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1892,7 +1922,7 @@
       "version": "0.2-265-gad902ca",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 1
       }
     },
@@ -1901,7 +1931,7 @@
       "version": null,
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1910,7 +1940,7 @@
       "version": "1.0.0",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-24T08:07:47.963Z",
+        "checked_at": "2027-01-01T07:41:06.549Z",
         "records": 0
       }
     },

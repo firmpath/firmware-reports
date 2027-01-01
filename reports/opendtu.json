@@ -7,8 +7,8 @@
   },
   "summary": {
     "fix": 7,
-    "look": 8,
-    "clear": 3,
+    "look": 9,
+    "clear": 2,
     "unwatched": 19,
     "vulnerabilities": 85,
     "nvd_would_report": 56,
@@ -1306,6 +1306,24 @@
       ]
     },
     {
+      "name": "micro-ecc",
+      "version": "1.1",
+      "action": "Version numbers can't settle this. Have a look.",
+      "vulns": [
+        {
+          "id": "35fb4dc388e0",
+          "title": " Timing side-channel: secret scalar bit compiled to a branch in EccPoint_mult (GCC -O3, ARM Cortex-M)",
+          "severity": "medium",
+          "vendor": "micro-ecc",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/kmackay/micro-ecc/security/advisories/GHSA-h3qq-qc3f-55pf"
+          ]
+        }
+      ]
+    },
+    {
       "name": "asynctcp",
       "version": "3.5.0",
       "action": "Move to a supported release: 3.5 is out of support",
@@ -1755,7 +1773,7 @@
       "version": "6.0.5",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 0
       }
     },
@@ -1773,7 +1791,7 @@
       "version": "0.2-255-g0dbb3f71c5f6",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 1
       }
     },

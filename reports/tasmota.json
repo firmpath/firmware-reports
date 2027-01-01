@@ -7,8 +7,8 @@
   },
   "summary": {
     "fix": 3,
-    "look": 3,
-    "clear": 4,
+    "look": 4,
+    "clear": 3,
     "unwatched": 14,
     "vulnerabilities": 52,
     "nvd_would_report": 17,
@@ -785,6 +785,24 @@
       ]
     },
     {
+      "name": "micro-ecc",
+      "version": "1.1",
+      "action": "Version numbers can't settle this. Have a look.",
+      "vulns": [
+        {
+          "id": "35fb4dc388e0",
+          "title": " Timing side-channel: secret scalar bit compiled to a branch in EccPoint_mult (GCC -O3, ARM Cortex-M)",
+          "severity": "medium",
+          "vendor": "micro-ecc",
+          "exploited": false,
+          "nvd_scanner": false,
+          "links": [
+            "https://github.com/kmackay/micro-ecc/security/advisories/GHSA-h3qq-qc3f-55pf"
+          ]
+        }
+      ]
+    },
+    {
       "name": "coex-lib",
       "version": null,
       "action": "Bundled in an SDK with no version of its own. Check the advisories.",
@@ -918,7 +936,7 @@
       "version": "0.2-265-gad902ca",
       "nvd": {
         "by": "name",
-        "checked_at": "2026-12-23T08:14:09.575Z",
+        "checked_at": "2026-12-31T08:00:16.355Z",
         "records": 1
       }
     },
